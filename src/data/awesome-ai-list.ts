@@ -1808,6 +1808,14 @@ const AwesomeAI: AwesomeAI[] = [
     source: "https://github.com/langflow-ai/langflow",
     tags: ["opensource", "aiAgentsWorkflows", "pluginsIntegrations"],
   },
+  {
+    title: "Hang a Masterpiece",
+    description: "AI wall-art assistant that reads a photo of your room and suggests public-domain paintings, sizes, frames and gallery-wall layouts to scale, then prints them framed to order",
+    preview: null,
+    website: "https://hangamasterpiece.com/your-room",
+    source: null,
+    tags: ["proprietary", "mediaGeneration"],
+  },
 ];
 
 function sortAwesomeAI() {
