@@ -887,6 +887,14 @@ const AwesomeAI: AwesomeAI[] = [
     tags: ["mediaGeneration", "opensource"],
   },
   {
+    title: "SpokesX",
+    description: "AI spokesperson video creation and marketing workspace combining isolated brand spaces, reusable AIGC actors, dual script and prompt video/image modes, upfront credit quotes, and 10 free no-login browser planning utilities",
+    website: "https://www.spokesx.com",
+    preview: null,
+    source: null,
+    tags: ["proprietary", "mediaGeneration", "contentGeneration", "businessProductivity"],
+  },
+  {
     title: "neural.love/ai-art-generator",
     description: "AI art generation",
     preview: null,

@@ -127,6 +127,7 @@ Add a tool via the **[Submit a tool](https://github.com/artemshar/awesome-ai/iss
 - [Stable Diffusion](https://github.com/CompVis/stable-diffusion) - Open source image generation
 - [DALL-E](https://openai.com/blog/dall-e/) - OpenAI's image generation model
 - [DragGAN](https://github.com/XingangPan/DragGAN) - Interactive image manipulation
+- [SpokesX](https://www.spokesx.com) - AI spokesperson video creation and marketing workspace combining isolated brand spaces, reusable AIGC actors, dual script and prompt video/image modes, upfront credit quotes, and 10 free no-login browser planning utilities
 - [neural.love/ai-art-generator](https://neural.love/ai-art-generator) - AI art generation
 - [Lensa by Prisma AI](https://prisma-ai.com/lensa) - AI photo editing
 - [PhotoOmni](https://photoomni.com/en) - Passport and visa photo preparation with country-specific compliance checks and optional expert review
