@@ -1808,6 +1808,14 @@ const AwesomeAI: AwesomeAI[] = [
     source: "https://github.com/langflow-ai/langflow",
     tags: ["opensource", "aiAgentsWorkflows", "pluginsIntegrations"],
   },
+  {
+    title: "Magic Hour",
+    description: "Browser-based AI video, image, and audio creation and editing platform for creators and teams, with a REST API, SDKs, and hosted MCP server for developers",
+    preview: null,
+    website: "https://magichour.ai/",
+    source: null,
+    tags: ["proprietary", "mediaGeneration", "pluginsIntegrations"],
+  },
 ];
 
 function sortAwesomeAI() {
