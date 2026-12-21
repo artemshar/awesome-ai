@@ -1856,6 +1856,14 @@ const AwesomeAI: AwesomeAI[] = [
     source: null,
     tags: ["proprietary", "mediaGeneration"],
   },
+  {
+    title: "Health Vietnam",
+    description: "Open 15-language health reference directory with 5 installable SKILL.md agent skills, zero-auth Remote MCP server (https://healthvietnam.com/mcp), and 16 core (41 total) browser-private clinical calculators (CC BY 4.0, non-diagnostic)",
+    preview: null,
+    website: "https://healthvietnam.com/en/tools",
+    source: "https://github.com/healthvietnam/healthvietnam.com",
+    tags: ["researchEducation", "aiAgentsWorkflows", "pluginsIntegrations"],
+  },
 ];
 
 function sortAwesomeAI() {
