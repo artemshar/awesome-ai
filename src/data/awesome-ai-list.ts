@@ -1864,6 +1864,14 @@ const AwesomeAI: AwesomeAI[] = [
     source: "https://github.com/healthvietnam/healthvietnam.com",
     tags: ["researchEducation", "aiAgentsWorkflows", "pluginsIntegrations"],
   },
+  {
+    title: "SpokesX",
+    description: "AI spokesperson video creation and marketing workspace combining isolated brand spaces, reusable AIGC actors, dual script and prompt video/image modes, upfront credit quotes, and 10 free no-login browser planning utilities",
+    preview: null,
+    website: "https://www.spokesx.com",
+    source: null,
+    tags: ["proprietary", "mediaGeneration", "contentGeneration", "businessProductivity"],
+  },
 ];
 
 function sortAwesomeAI() {
