@@ -1808,6 +1808,14 @@ const AwesomeAI: AwesomeAI[] = [
     source: "https://github.com/langflow-ai/langflow",
     tags: ["opensource", "aiAgentsWorkflows", "pluginsIntegrations"],
   },
+  {
+    title: "ReMynd",
+    description: "macOS desktop app that gives your computer local photographic memory for you and your AI agents: captures focused windows and transcribes audio locally, with MCP access for Claude Code, Codex and other agents",
+    preview: null,
+    website: "https://remyndai.com",
+    source: null,
+    tags: ["proprietary", "businessProductivity", "aiAgentsWorkflows", "pluginsIntegrations"],
+  },
 ];
 
 function sortAwesomeAI() {
