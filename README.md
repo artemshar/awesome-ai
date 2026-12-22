@@ -4,17 +4,17 @@
 
 > A curated list of AI tools, platforms, and resources for developers, creators, and businesses.
 
-**224 tools** in **12 categories**. Search and filter them on the **[website](https://artemshar.github.io/awesome-ai/)**.
+**225 tools** in **12 categories**. Search and filter them on the **[website](https://artemshar.github.io/awesome-ai/)**.
 
 [![Add your tool](https://img.shields.io/badge/%2B_Add_your_tool-2ea44f?style=for-the-badge)](https://github.com/artemshar/awesome-ai/new/main/data/tools?filename=your-tool-name.yml&value=%23%20yaml-language-server%3A%20%24schema%3D..%2Ftool.schema.json%0A%23%201.%20Rename%20the%20file%20above%20to%20%3Cyour-tool-name%3E.yml%3A%20lowercase%20letters%2C%20digits%20and%20dashes%0A%23%202.%20Fill%20in%20the%20fields%2C%20then%20press%20%22Commit%20changes...%22%20and%20%22Propose%20changes%22%0A%23%20Guide%3A%20https%3A%2F%2Fgithub.com%2Fartemshar%2Fawesome-ai%2Fblob%2Fmain%2FCONTRIBUTING.md%0Atitle%3A%20Your%20Tool%0Adescription%3A%20One%20or%20two%20plain%20sentences%20about%20what%20the%20tool%20does%0Awebsite%3A%20https%3A%2F%2Fexample.com%0A%23%20source%3A%20https%3A%2F%2Fgithub.com%2Fyou%2Fyour-tool%20%20%23%20uncomment%20if%20the%20code%20is%20public%0Acategories%3A%20%5BdevelopmentEnvironment%5D%20%20%23%201-3%20categories%2C%20the%20first%20one%20is%20the%20main%0Atags%3A%20%5Bproprietary%5D%20%20%23%20opensource%20or%20proprietary%2C%20plus%20mcp%20if%20it%20ships%20an%20MCP%20server%0A)
 [![Browse the website](https://img.shields.io/badge/Browse_the_website-1f6feb?style=for-the-badge)](https://artemshar.github.io/awesome-ai/)
 
 ## Contents
 
-- [🌱 New this month](#-new-this-month) (21)
+- [🌱 New this month](#-new-this-month) (22)
 - [Foundation Models](#foundation-models) (14)
 - [Development Environment](#development-environment) (50)
-- [Application Development](#application-development) (26)
+- [Application Development](#application-development) (27)
 - [Media Generation](#media-generation) (47)
 - [Business & Productivity](#business--productivity) (17)
 - [Infrastructure & Operations](#infrastructure--operations) (5)
@@ -31,6 +31,7 @@
 
 ## 🌱 New this month
 
+- [A7s Builder](https://builder.a7s.ai) - MIT-licensed, agent-native full-stack AI product starter for TanStack Start and Cloudflare Workers, D1, and R2. Includes auth, multi-gateway billing, i18n, a bilingual admin console, and a scoped Streamable HTTP admin MCP server. · *Application Development* [![GitHub](https://img.shields.io/github/stars/A7s-AI/a7s-builder?style=flat&logo=github&label=)](https://github.com/A7s-AI/a7s-builder)
 - [Adun](https://adun.dev) - AI tutor that builds a learning plan around your goal and level, checks your reasoning, then gives you a new problem to solve without hints. Runs on your own AI model or account · *Research & Education*
 - [Agent Barn](https://agentbarn.dev) - Self-hosted control plane for AI agents on Kubernetes. Teams talk to agents in Slack, Teams, Telegram, or email, agents work across Jira, GitHub, and Confluence, and every tool call and cost is recorded · *AI Agents & Workflows* [![GitHub](https://img.shields.io/github/stars/aai-labs/agent-barn?style=flat&logo=github&label=)](https://github.com/aai-labs/agent-barn)
 - [Alter Ego](https://cloudalterego.cafeboon.com) - MCP server that gives ChatGPT, Claude, Gemini, and other AI chats shared rules, a profile, and work history stored as plain files in your own cloud storage · *Business & Productivity*
@@ -140,8 +141,9 @@
 ## Application Development
 
 <details open>
-<summary>Full-stack generators, UI/UX tools, and backend development platforms · <b>26 tools</b> · <a href="https://artemshar.github.io/awesome-ai/?categories=appDevelopment">filter on the website</a></summary>
+<summary>Full-stack generators, UI/UX tools, and backend development platforms · <b>27 tools</b> · <a href="https://artemshar.github.io/awesome-ai/?categories=appDevelopment">filter on the website</a></summary>
 
+- [A7s Builder](https://builder.a7s.ai) 🆕 - MIT-licensed, agent-native full-stack AI product starter for TanStack Start and Cloudflare Workers, D1, and R2. Includes auth, multi-gateway billing, i18n, a bilingual admin console, and a scoped Streamable HTTP admin MCP server. [![GitHub](https://img.shields.io/github/stars/A7s-AI/a7s-builder?style=flat&logo=github&label=)](https://github.com/A7s-AI/a7s-builder)
 - [ArtiGram](https://artigram.cafeboon.com) 🆕 - Free gallery of interactive HTML artifacts made with AI assistants, such as small apps, games, and data visualisations, with a remote MCP server for publishing
 - [Bolt.diy](https://github.com/stackblitz-labs/bolt.diy) - Open source version of Bolt.new for prompting, running, editing and deploying full-stack web apps with any LLM provider [![GitHub](https://img.shields.io/github/stars/stackblitz-labs/bolt.diy?style=flat&logo=github&label=)](https://github.com/stackblitz-labs/bolt.diy)
 - [Bolt.new](https://bolt.new) - Browser-based AI builder by StackBlitz that creates and deploys websites, web apps and prototypes from text prompts
@@ -402,9 +404,9 @@
 Tags cut across categories. Open them on the website to combine with categories and search.
 
 - [Our Favorite](https://artemshar.github.io/awesome-ai/?tags=favorite) (5) - Our favorite AI tools that you must absolutely check out! (maintainers only)
-- [Open Source](https://artemshar.github.io/awesome-ai/?tags=opensource) (66) - Source code is publicly available (partially or completely)
+- [Open Source](https://artemshar.github.io/awesome-ai/?tags=opensource) (67) - Source code is publicly available (partially or completely)
 - [Proprietary](https://artemshar.github.io/awesome-ai/?tags=proprietary) (158) - Owned by a specific entity, source code is not publicly available
-- [MCP](https://artemshar.github.io/awesome-ai/?tags=mcp) (14) - Ships a Model Context Protocol (MCP) server, so AI agents can use it directly
+- [MCP](https://artemshar.github.io/awesome-ai/?tags=mcp) (15) - Ships a Model Context Protocol (MCP) server, so AI agents can use it directly
 
 ## Contributing
 
