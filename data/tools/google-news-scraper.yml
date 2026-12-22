@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Google News Scraper (Apify)
+description: Searches Google News by keyword and returns article headlines, sources, dates and links as structured data for news monitoring and research.
+website: https://apify.com/johnvc/googlenewsapi
+categories: [businessProductivity, researchEducation]
+tags: [proprietary, mcp]
