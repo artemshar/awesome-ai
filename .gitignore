@@ -22,3 +22,4 @@ yarn-error.log*
 
 # Local drafts of GitHub comments and issues
 /.github-messages
+.cursor
