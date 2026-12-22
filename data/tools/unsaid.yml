@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Unsaid
+description: Gives one prompt to several coding agents, or to one agent several times, and lists the decisions the prompt left open.
+website: https://unsaid.pzza.works
+source: https://github.com/pzzaworks/unsaid
+categories: [aiAgentsWorkflows, developmentEnvironment]
+tags: [opensource]
