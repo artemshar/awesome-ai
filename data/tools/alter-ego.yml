@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Alter Ego
+description: MCP server that gives ChatGPT, Claude, Gemini, and other AI chats shared rules, a profile, and work history stored as plain files in your own cloud storage
+website: https://cloudalterego.cafeboon.com
+categories: [businessProductivity, pluginsIntegrations]
+tags: [proprietary, mcp]

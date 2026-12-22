@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Agent Barn
+description: Self-hosted control plane for AI agents on Kubernetes. Teams talk to agents in Slack, Teams, Telegram, or email, agents work across Jira, GitHub, and Confluence, and every tool call and cost is recorded
+website: https://agentbarn.dev
+source: https://github.com/aai-labs/agent-barn
+categories: [aiAgentsWorkflows, infrastructureOperations]
+tags: [opensource]

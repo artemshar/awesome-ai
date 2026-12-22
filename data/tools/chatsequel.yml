@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: ChatSequel
+description: Free Chrome extension that automatically continues ChatGPT replies after a set delay, with per-tab controls and a handoff summary for moving long chats to a new one
+website: https://chromewebstore.google.com/detail/cdkihfdcmchokmfbpeglffiiknmmjdcj
+categories: [pluginsIntegrations, businessProductivity]
+tags: [proprietary]

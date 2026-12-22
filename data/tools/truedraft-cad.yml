@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: TrueDraft CAD
+description: Browser-based 2D and multi-story 3D floor plan CAD that traces sketches, photos, or PDF plans into editable walls with AI and exports scaled PDF, DXF, OBJ, and STL files
+website: https://www.truedraftcad.com
+source: https://github.com/truedraftcad/truedraft-cad
+categories: [businessProductivity, mediaGeneration]
+tags: [opensource]

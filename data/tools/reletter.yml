@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Reletter
+description: Replaces existing text in screenshots, menus, and product photos in the browser, with an AI redraw mode for textured or styled lettering
+website: https://aiedittextinimage.com
+categories: [mediaGeneration, businessProductivity]
+tags: [proprietary]

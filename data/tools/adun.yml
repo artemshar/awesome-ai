@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Adun
+description: AI tutor that builds a learning plan around your goal and level, checks your reasoning, then gives you a new problem to solve without hints. Runs on your own AI model or account
+website: https://adun.dev
+categories: [researchEducation]
+tags: [proprietary]

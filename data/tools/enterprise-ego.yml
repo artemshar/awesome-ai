@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Enterprise Ego
+description: Keeps company AI conversations from Claude, ChatGPT, and Microsoft 365 Copilot in the company's own storage, so the whole team's AI can reuse that knowledge
+website: https://enterpriseego.cafeboon.com
+categories: [businessProductivity, pluginsIntegrations]
+tags: [proprietary, mcp]

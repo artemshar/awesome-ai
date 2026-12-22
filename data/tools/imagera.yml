@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Imagera
+description: AI studio to create and edit images, video, voice, and music with many models side by side, with Character IDs that keep faces and products consistent across shots
+website: https://imagera.ai
+categories: [mediaGeneration, contentGeneration]
+tags: [proprietary]

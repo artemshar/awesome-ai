@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: TinyMusic
+description: AI song generator that turns a text prompt or lyrics into a full track with vocals or an instrumental, with chat-based edits and watermark-free MP3/WAV export
+website: https://tinymusic.ai
+categories: [mediaGeneration, contentGeneration]
+tags: [proprietary]

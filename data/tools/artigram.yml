@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: ArtiGram
+description: Free gallery of interactive HTML artifacts made with AI assistants, such as small apps, games, and data visualisations, with a remote MCP server for publishing
+website: https://artigram.cafeboon.com
+categories: [appDevelopment]
+tags: [proprietary, mcp]
