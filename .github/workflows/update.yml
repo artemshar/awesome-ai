@@ -36,9 +36,10 @@ jobs:
       - run: npm ci
 
       - name: Configure git
+        # --global: docusaurus deploy commits from a temporary gh-pages clone outside the workspace
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
       - name: Stamp addedAt on new tools
         run: npm run stamp-added-at
