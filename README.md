@@ -11,7 +11,7 @@
 
 ## Contents
 
-- [🆕 New this month](#-new-this-month) (20)
+- [🌱 New this month](#-new-this-month) (20)
 - [Foundation Models](#foundation-models) (14)
 - [Development Environment](#development-environment) (50)
 - [Application Development](#application-development) (34)
@@ -29,7 +29,7 @@
 
 ⭐ our favorite · 🆕 added in the last 30 days · ![GitHub](https://img.shields.io/badge/-stars-555?style=flat&logo=github&label=) open source, links to the repository
 
-## 🆕 New this month
+## 🌱 New this month
 
 - [Adun](https://adun.dev) - AI tutor that builds a learning plan around your goal and level, checks your reasoning, then gives you a new problem to solve without hints. Runs on your own AI model or account · *Research & Education*
 - [Agent Barn](https://agentbarn.dev) - Self-hosted control plane for AI agents on Kubernetes. Teams talk to agents in Slack, Teams, Telegram, or email, agents work across Jira, GitHub, and Confluence, and every tool call and cost is recorded · *AI Agents & Workflows* [![GitHub](https://img.shields.io/github/stars/aai-labs/agent-barn?style=flat&logo=github&label=)](https://github.com/aai-labs/agent-barn)
