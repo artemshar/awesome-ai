@@ -1,0 +1,51 @@
+name: Validate tools
+
+on:
+  pull_request:
+    paths:
+      - "data/**"
+      - "scripts/**"
+      - "src/**"
+      - "README.md"
+      - "package.json"
+      - "package-lock.json"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci
+
+      - name: Find changed files
+        id: changed
+        env:
+          BASE_REF: ${{ github.base_ref }}
+        run: |
+          added=$(git diff --name-only --diff-filter=A "origin/$BASE_REF...HEAD" -- 'data/tools/*.yml' 'data/tools/*.yaml' | tr '\n' ' ')
+          echo "added=$added" >> "$GITHUB_OUTPUT"
+          if git diff --name-only "origin/$BASE_REF...HEAD" | grep -qx 'README.md'; then
+            echo "::warning file=README.md::README.md is generated automatically after merge. Please revert your changes to it and edit data/tools/*.yml instead."
+          fi
+
+      - name: Validate data/tools
+        env:
+          ADDED: ${{ steps.changed.outputs.added }}
+        run: node scripts/validate-tools.mjs --check-urls --added $ADDED
+
+      - name: Type check the site
+        run: npm run typecheck
+
+      - name: Generate README (dry run)
+        run: npm run generate-readme
