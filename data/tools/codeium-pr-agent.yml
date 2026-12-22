@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Codeium PR Agent
+description: Automated code reviews
+website: https://github.com/Codium-ai/pr-agent
+source: https://github.com/Codium-ai/pr-agent
+categories: [versionControl]
+tags: [opensource]
+addedAt: 2025-08-10

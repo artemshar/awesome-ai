@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Blinky
+description: Debugging agent
+website: https://github.com/seahyinghang8/blinky
+source: https://github.com/seahyinghang8/blinky
+categories: [pluginsIntegrations]
+tags: [opensource]
+addedAt: 2025-08-10

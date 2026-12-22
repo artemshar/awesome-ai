@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Trag
+description: Code review patterns
+website: https://usetrag.com/
+categories: [versionControl]
+tags: [proprietary]
+addedAt: 2025-08-10

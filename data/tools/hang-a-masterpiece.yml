@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Hang a Masterpiece
+description: AI wall-art assistant that reads a photo of your room and suggests public-domain paintings, sizes, frames and gallery-wall layouts to scale, then prints them framed to order
+website: https://hangamasterpiece.com/your-room
+categories: [mediaGeneration]
+tags: [proprietary]
+addedAt: 2026-12-21

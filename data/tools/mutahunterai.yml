@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: MutahunterAI
+description: Vulnerability testing
+website: https://github.com/codeintegrity-ai/mutahunter
+source: https://github.com/codeintegrity-ai/mutahunter
+categories: [developmentEnvironment]
+tags: [opensource]
+addedAt: 2025-08-10

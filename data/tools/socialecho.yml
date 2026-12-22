@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: SocialEcho
+description: AI-assisted workspace for social media publishing, engagement, listening, and analytics across multiple networks
+website: https://www.socialecho.net/
+categories: [businessProductivity, contentGeneration]
+tags: [proprietary]
+addedAt: 2026-09-30

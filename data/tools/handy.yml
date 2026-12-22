@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Handy
+description: Open-source, offline speech-to-text desktop app that transcribes locally and pastes the text into any field
+website: https://handy.computer
+source: https://github.com/cjpais/handy
+categories: [businessProductivity, contentGeneration]
+tags: [opensource]
+addedAt: 2026-10-20

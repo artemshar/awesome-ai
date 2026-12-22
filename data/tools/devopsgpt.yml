@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: DevOpsGPT
+description: AI-Driven Development Automation
+website: https://github.com/kuafuai/DevOpsGPT
+source: https://github.com/kuafuai/DevOpsGPT
+categories: [researchEducation]
+tags: [opensource]
+addedAt: 2025-08-10

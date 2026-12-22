@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: ChatWithGit
+description: GitHub search plugin
+website: https://gitsearch.sdan.io/
+categories: [pluginsIntegrations]
+tags: [opensource]
+addedAt: 2025-08-10

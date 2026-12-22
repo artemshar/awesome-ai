@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: DiagramGPT
+description: AI-based diagram generation
+website: https://www.eraser.io/diagramgpt
+categories: [developmentEnvironment]
+tags: [proprietary]
+addedAt: 2025-08-10

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: CodeReviewBot
+description: GitHub code reviews
+website: https://codereviewbot.ai/
+categories: [versionControl]
+tags: [proprietary]
+addedAt: 2025-08-10

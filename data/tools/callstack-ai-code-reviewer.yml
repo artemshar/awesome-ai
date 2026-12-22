@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Callstack.ai Code Reviewer
+description: PR reviewer
+website: https://callstack.ai/code-reviewer
+categories: [versionControl]
+tags: [proprietary]
+addedAt: 2025-08-10

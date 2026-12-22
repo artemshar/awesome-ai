@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Rao Edits
+description: AI-powered image generation and photo editing platform for creating and transforming visual content
+website: https://raoedits.top/
+categories: [mediaGeneration, contentGeneration]
+tags: [proprietary]
+addedAt: 2026-08-03

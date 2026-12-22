@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Lensa by Prisma AI
+description: AI photo editing
+website: https://prisma-ai.com/lensa
+categories: [mediaGeneration]
+tags: [proprietary]
+addedAt: 2025-08-10

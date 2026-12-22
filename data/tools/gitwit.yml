@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: GitWit
+description: Web-based ReactJS editor with AI
+website: https://gitwit.dev/
+categories: [developmentEnvironment]
+tags: [proprietary]
+addedAt: 2025-08-10

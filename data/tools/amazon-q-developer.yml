@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Amazon Q Developer
+description: AI coding assistant with security scanning
+website: https://aws.amazon.com/q/developer/
+categories: [developmentEnvironment, infrastructureOperations]
+tags: [proprietary]
+addedAt: 2025-08-10

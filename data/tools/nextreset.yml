@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: NextReset
+description: "Independent, source-linked Codex reset history and official AI incident references, with a browser-local personal timer; no private account access or timing guarantees"
+website: https://nextreset.ai/
+categories: [researchEducation, developmentEnvironment]
+tags: [proprietary]
+addedAt: 2026-09-30

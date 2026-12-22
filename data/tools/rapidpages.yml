@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Rapidpages
+description: Open source UI generator
+website: https://github.com/rapidpages/rapidpages
+source: https://github.com/rapidpages/rapidpages
+categories: [appDevelopment]
+tags: [opensource]
+addedAt: 2025-08-10

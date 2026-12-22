@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: CodeLlama
+description: Code-specialized version of Llama 2
+website: https://ai.meta.com/blog/code-llama-large-language-model-coding/
+categories: [foundationModels, codeGeneration]
+tags: [opensource]
+addedAt: 2025-08-10

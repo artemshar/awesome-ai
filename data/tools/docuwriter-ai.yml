@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: DocuWriter.ai
+description: "Automated code & API documentation"
+website: https://www.docuwriter.ai/
+categories: [developmentEnvironment]
+tags: [proprietary]
+addedAt: 2025-08-10

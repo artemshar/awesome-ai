@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: UI Pilot
+description: AI code editor for Material UI forms
+website: https://ui-pilot.com/
+categories: [developmentEnvironment]
+tags: [proprietary]
+addedAt: 2025-08-10

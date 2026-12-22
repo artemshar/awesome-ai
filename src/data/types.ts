@@ -1,30 +1,37 @@
-export type TagType = 
-| "favorite" 
-| "opensource" 
-| "proprietary" 
-| "foundationModels" 
-| "developmentEnvironment"  // merged from IDEs, codeAssistants, testingQA, documentation
-| "appDevelopment"          // merged from fullStackGenerators, uiuxGenerators, databaseBackend
-| "mediaGeneration"         // merged from imageGeneration, videoCreation, audioMusic
-| "businessProductivity"    // keep as is
-| "infrastructureOperations" // merged from modelServing, securityCompliance
-| "researchEducation"       // merged from researchTools, experimentationTools
-| "versionControl"          // merged from gitClients, prCodeReview
-| "codeGeneration"          // merged from codeGenerators, shellCliTools
-| "pluginsIntegrations"     // merged from openaiPlugins, developmentAgents
-| "contentGeneration"       // keep as is
-| "projectManagement"       // keep as is
-| "aiAgentsWorkflows"
+export type CategoryType =
+  | "foundationModels"
+  | "developmentEnvironment"
+  | "appDevelopment"
+  | "mediaGeneration"
+  | "businessProductivity"
+  | "infrastructureOperations"
+  | "researchEducation"
+  | "versionControl"
+  | "codeGeneration"
+  | "pluginsIntegrations"
+  | "contentGeneration"
+  | "projectManagement"
+  | "aiAgentsWorkflows";
 
-
+export type TagType = "favorite" | "opensource" | "proprietary" | "mcp";
 
 export type AwesomeAI = {
+  slug: string;
   title: string;
   description: string;
   preview: string | null; // null = use our serverless screenshot service
   website: string;
   source: string | null;
+  // The first category is the main one: it defines the README section.
+  categories: CategoryType[];
   tags: TagType[];
+  addedAt: string; // YYYY-MM-DD
+};
+
+export type Category = {
+  label: string;
+  description: string;
+  color: string;
 };
 
 export type Tag = {

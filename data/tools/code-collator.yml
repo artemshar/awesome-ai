@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: code-collator
+description: Codebase documentation
+website: https://github.com/tawandakembo/code-collator
+source: https://github.com/tawandakembo/code-collator
+categories: [codeGeneration]
+tags: [opensource]
+addedAt: 2025-08-10

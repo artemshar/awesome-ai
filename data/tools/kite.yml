@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Kite
+description: Design tool your AI agents and your team share. Claude, ChatGPT, Cursor or Codex connect through a hosted MCP server and draw editable layers in the same file your team edits live.
+website: https://kite.new/
+categories: [appDevelopment, pluginsIntegrations]
+tags: [proprietary, mcp]
+addedAt: 2026-12-21

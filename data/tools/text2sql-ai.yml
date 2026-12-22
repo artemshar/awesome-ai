@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: TEXT2SQL.AI
+description: AI-powered SQL query builder
+website: https://www.text2sql.ai/
+categories: [appDevelopment]
+tags: [proprietary]
+addedAt: 2025-08-10

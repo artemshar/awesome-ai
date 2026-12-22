@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Android Studio Bot
+description: Android development assistant
+website: https://developer.android.com/studio/preview/studio-bot
+categories: [developmentEnvironment]
+tags: [proprietary]
+addedAt: 2025-08-10

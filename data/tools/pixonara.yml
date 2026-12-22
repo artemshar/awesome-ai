@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Pixonara
+description: Prompt gallery and browser tool for generating and adapting AI images and videos
+website: https://pixonara.com
+categories: [mediaGeneration, contentGeneration]
+tags: [proprietary]
+addedAt: 2026-10-20

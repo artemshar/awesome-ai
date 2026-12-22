@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Rendition Create
+description: UI component generator
+website: https://www.renditioncreate.com/
+categories: [appDevelopment]
+tags: [proprietary]
+addedAt: 2025-08-10

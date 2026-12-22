@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Windsurf
+description: AI-powered IDE with advanced features
+website: https://codeium.com/windsurf
+categories: [developmentEnvironment]
+tags: [proprietary]
+addedAt: 2025-08-10

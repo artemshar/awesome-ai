@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: GPT Migrate
+description: Code migration
+website: https://github.com/0xpayne/gpt-migrate
+source: https://github.com/0xpayne/gpt-migrate
+categories: [pluginsIntegrations]
+tags: [opensource]
+addedAt: 2025-08-10

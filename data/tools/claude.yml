@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Claude
+description: Anthropic's AI assistant
+website: https://www.anthropic.com/claude
+categories: [foundationModels]
+tags: [favorite, proprietary]
+addedAt: 2025-08-10

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: CareJobs
+description: Free AI writing tools for healthcare workers, including cover letters, resume bullets, interview practice, and offer emails
+website: https://carejobs.now/tools
+categories: [businessProductivity, contentGeneration]
+tags: [proprietary]
+addedAt: 2026-10-20

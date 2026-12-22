@@ -1,0 +1,4 @@
+{
+  "//": "Lets Node scripts in /scripts import taxonomy.ts and links.ts as ES modules without warnings.",
+  "type": "module"
+}

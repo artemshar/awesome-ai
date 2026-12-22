@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: EntelligenceAI
+description: AI code reviews
+website: https://entelligence.ai/pr
+categories: [versionControl]
+tags: [proprietary]
+addedAt: 2025-08-10

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Autoposting
+description: AI social media manager that writes in your voice, clips long video, and schedules to five networks
+website: https://autoposting.ai
+categories: [businessProductivity, contentGeneration, mediaGeneration]
+tags: [proprietary]
+addedAt: 2026-09-30

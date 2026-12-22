@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Google NotebookLM
+description: "AI Research Tool & Thinking Partner"
+website: https://notebooklm.google
+categories: [researchEducation]
+tags: [proprietary]
+addedAt: 2025-12-08

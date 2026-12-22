@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Blackbox AI
+description: VS Code extension with references
+website: https://www.useblackbox.io/
+categories: [developmentEnvironment]
+tags: [proprietary]
+addedAt: 2025-08-10

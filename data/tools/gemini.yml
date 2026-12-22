@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Gemini
+description: Google's multimodal model
+website: https://deepmind.google/technologies/gemini/
+categories: [foundationModels]
+tags: [proprietary]
+addedAt: 2025-08-10

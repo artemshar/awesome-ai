@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: aiXcoder
+description: Multi-IDE assistant
+website: https://www.aixcoder.com/en/
+categories: [developmentEnvironment]
+tags: [proprietary]
+addedAt: 2025-08-10

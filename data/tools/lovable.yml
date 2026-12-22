@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Lovable
+description: Full-stack app development platform
+website: https://lovable.dev/
+categories: [appDevelopment]
+tags: [proprietary]
+addedAt: 2025-08-10

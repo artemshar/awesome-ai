@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Health Vietnam
+description: "Open 15-language health reference directory with 5 installable SKILL.md agent skills, zero-auth Remote MCP server (https://healthvietnam.com/mcp), and 16 core (41 total) browser-private clinical calculators (CC BY 4.0, non-diagnostic)"
+website: https://healthvietnam.com/en/tools
+source: https://github.com/healthvietnam/healthvietnam.com
+categories: [researchEducation, aiAgentsWorkflows, pluginsIntegrations]
+tags: [opensource, mcp]
+addedAt: 2026-12-21

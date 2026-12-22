@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: OneCompiler
+description: Multi-language online compiler with AI
+website: https://onecompiler.com/
+categories: [developmentEnvironment]
+tags: [proprietary]
+addedAt: 2025-08-10

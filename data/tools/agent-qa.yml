@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Agent QA
+description: Self-improving QA agent for natural-language web and mobile tests with persistent test memory and UI-change adaptation
+website: https://github.com/vostride/agent-qa
+source: https://github.com/vostride/agent-qa
+categories: [developmentEnvironment, aiAgentsWorkflows]
+tags: [opensource]
+addedAt: 2026-08-23

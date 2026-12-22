@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Tale
+description: Self-hosted team workspace for assigning tasks to AI agents, sharing project context, and reviewing their deliverables
+website: https://tale.dev
+source: https://github.com/tale-project/tale
+categories: [businessProductivity, projectManagement, aiAgentsWorkflows]
+tags: [opensource]
+addedAt: 2026-10-20

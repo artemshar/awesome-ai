@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Duckie
+description: Repository modification assistant
+website: https://duckie.ai/
+categories: [versionControl]
+tags: [proprietary]
+addedAt: 2025-08-10

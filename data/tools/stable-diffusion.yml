@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Stable Diffusion
+description: Open source image generation
+website: https://github.com/CompVis/stable-diffusion
+source: https://github.com/CompVis/stable-diffusion
+categories: [mediaGeneration]
+tags: [opensource]
+addedAt: 2025-08-10

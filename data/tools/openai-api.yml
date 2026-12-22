@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: OpenAI API
+description: ChatGPT creators
+website: https://platform.openai.com/docs/overview
+categories: [foundationModels]
+tags: [proprietary]
+addedAt: 2025-08-10

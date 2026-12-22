@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Orkas
+description: Open-source, local-first desktop AI workforce with a Commander that coordinates specialist agents through one chat
+website: https://orkas.ai/?source=gh_artemshar
+source: https://github.com/Orkas-AI/Orkas
+categories: [aiAgentsWorkflows, businessProductivity]
+tags: [opensource]
+addedAt: 2026-09-30

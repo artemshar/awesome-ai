@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: ReMynd
+description: "macOS desktop app that gives your computer local photographic memory for you and your AI agents: captures focused windows and transcribes audio locally, with MCP access for Claude Code, Codex and other agents"
+website: https://remyndai.com
+categories: [businessProductivity, aiAgentsWorkflows, pluginsIntegrations]
+tags: [proprietary, mcp]
+addedAt: 2026-12-21

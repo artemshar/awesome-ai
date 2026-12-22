@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Magic Hour
+description: Browser-based AI video, image, and audio creation and editing platform for creators and teams, with a REST API, SDKs, and hosted MCP server for developers
+website: https://magichour.ai/
+categories: [mediaGeneration, pluginsIntegrations]
+tags: [proprietary, mcp]
+addedAt: 2026-12-21

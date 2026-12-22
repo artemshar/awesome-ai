@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: CodePal
+description: Code generation and refactoring
+website: https://codepal.ai/
+categories: [codeGeneration]
+tags: [proprietary]
+addedAt: 2025-08-10

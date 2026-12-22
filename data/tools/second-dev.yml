@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Second.dev
+description: Feature addition
+website: https://www.second.dev/
+categories: [pluginsIntegrations]
+tags: [proprietary]
+addedAt: 2025-08-10

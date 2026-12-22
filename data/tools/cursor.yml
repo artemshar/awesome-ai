@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Cursor
+description: AI-powered IDE with chat, edit, generate and debug features
+website: https://www.cursor.com/
+categories: [developmentEnvironment]
+tags: [favorite, proprietary]
+addedAt: 2025-08-10

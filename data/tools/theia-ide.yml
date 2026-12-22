@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Theia IDE
+description: Extensible open-source IDE with AI features
+website: https://theia-ide.org/
+categories: [developmentEnvironment]
+tags: [opensource]
+addedAt: 2025-08-10

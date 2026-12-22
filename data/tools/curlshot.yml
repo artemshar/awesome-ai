@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: CurlShot
+description: Screenshot API with a hosted MCP server that lets AI agents capture rendered web pages as images, PDFs, or scrolling videos
+website: https://curlshot.com
+categories: [pluginsIntegrations, aiAgentsWorkflows]
+tags: [proprietary, mcp]
+addedAt: 2026-10-20

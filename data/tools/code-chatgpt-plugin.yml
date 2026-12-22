@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Code ChatGPT Plugin
+description: Code context plugin
+website: https://github.com/kesor/chatgpt-code-plugin
+source: https://github.com/kesor/chatgpt-code-plugin
+categories: [pluginsIntegrations]
+tags: [opensource]
+addedAt: 2025-08-10

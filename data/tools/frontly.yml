@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Frontly
+description: Image to HTML/CSS converter
+website: https://fronty.com/
+categories: [appDevelopment]
+tags: [proprietary]
+addedAt: 2025-08-10

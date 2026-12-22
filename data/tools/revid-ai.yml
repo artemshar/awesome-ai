@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: revid.ai
+description: Video templates
+website: https://www.revid.ai/
+categories: [mediaGeneration]
+tags: [proprietary]
+addedAt: 2025-08-10

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: DeepSeek
+description: DeepSeek creators
+website: https://api-docs.deepseek.com/
+categories: [foundationModels]
+tags: [favorite, opensource]
+addedAt: 2025-08-10

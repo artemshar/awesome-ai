@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Humanize-Text
+description: Open-source Python toolkit for multi-stage rewriting of AI-assisted drafts
+website: https://github.com/lynote-ai/humanize-text
+source: https://github.com/lynote-ai/humanize-text
+categories: [contentGeneration]
+tags: [opensource]
+addedAt: 2026-08-03

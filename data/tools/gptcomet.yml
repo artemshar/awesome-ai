@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: gptcomet
+description: Commit message generator
+website: https://github.com/belingud/gptcomet
+source: https://github.com/belingud/gptcomet
+categories: [codeGeneration]
+tags: [opensource]
+addedAt: 2025-08-10

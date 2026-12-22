@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: GitButler
+description: Multi-branch Git client
+website: https://gitbutler.com/
+categories: [versionControl]
+tags: [proprietary]
+addedAt: 2025-08-10

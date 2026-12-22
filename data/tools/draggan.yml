@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: DragGAN
+description: Interactive image manipulation
+website: https://github.com/XingangPan/DragGAN
+source: https://github.com/XingangPan/DragGAN
+categories: [mediaGeneration]
+tags: [opensource]
+addedAt: 2025-08-10

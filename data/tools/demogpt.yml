@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: DemoGPT
+description: Auto Gen-AI App Generator
+website: https://github.com/melih-unsal/DemoGPT
+source: https://github.com/melih-unsal/DemoGPT
+categories: [researchEducation]
+tags: [opensource]
+addedAt: 2025-08-10

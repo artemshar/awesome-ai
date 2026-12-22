@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Co.dev
+description: Full-stack application development platform
+website: https://www.co.dev/
+categories: [appDevelopment]
+tags: [proprietary]
+addedAt: 2025-08-10

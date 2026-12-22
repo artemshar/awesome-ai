@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Swimm
+description: Contextual code understanding and documentation
+website: https://swimm.io
+categories: [developmentEnvironment]
+tags: [proprietary]
+addedAt: 2025-08-10

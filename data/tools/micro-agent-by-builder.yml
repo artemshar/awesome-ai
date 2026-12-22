@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Micro Agent by Builder
+description: Code writing agent
+website: https://www.builder.io/blog/micro-agent
+categories: [pluginsIntegrations]
+tags: [proprietary]
+addedAt: 2025-08-10

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Test Gru
+description: Enterprise test automation
+website: https://gru.ai/home#test-gru
+categories: [developmentEnvironment]
+tags: [proprietary]
+addedAt: 2025-08-10

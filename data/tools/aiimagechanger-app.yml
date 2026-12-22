@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: AIImageChanger.app
+description: Browser-based AI image editor for prompt-driven changes to uploaded photos
+website: https://aiimagechanger.app/
+categories: [mediaGeneration, contentGeneration]
+tags: [proprietary]
+addedAt: 2026-10-20

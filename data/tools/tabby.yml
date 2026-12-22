@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Tabby
+description: Self-hosted code completion
+website: https://tabbyml.github.io/tabby/
+categories: [infrastructureOperations]
+tags: [opensource]
+addedAt: 2025-08-10

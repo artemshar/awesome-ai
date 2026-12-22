@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: CodeAnt AI
+description: Automated PR creation
+website: https://www.codeant.ai/
+categories: [versionControl]
+tags: [proprietary]
+addedAt: 2025-08-10

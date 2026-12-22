@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: AutoRegex
+description: Regex generation
+website: https://www.autoregex.xyz/
+categories: [codeGeneration]
+tags: [proprietary]
+addedAt: 2025-08-10

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: replit-code-v1-3b
+description: Open source code completion model
+website: https://huggingface.co/replit/replit-code-v1-3b
+categories: [foundationModels, codeGeneration]
+tags: [opensource]
+addedAt: 2025-08-10

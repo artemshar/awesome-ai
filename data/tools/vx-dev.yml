@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: vx.dev
+description: UI generation for PRs
+website: https://github.com/Yuyz0112/vx.dev
+source: https://github.com/Yuyz0112/vx.dev
+categories: [versionControl]
+tags: [opensource]
+addedAt: 2025-08-10

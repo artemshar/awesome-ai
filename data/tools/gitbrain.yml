@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: GitBrain
+description: AI-powered Git workflow
+website: https://gitbrain.dev/
+categories: [versionControl]
+tags: [proprietary]
+addedAt: 2025-08-10

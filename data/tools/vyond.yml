@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Vyond
+description: Animated video generation
+website: https://www.vyond.com/
+categories: [mediaGeneration, businessProductivity, contentGeneration]
+tags: [proprietary]
+addedAt: 2025-08-10

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Capsule
+description: Video production workflow
+website: https://www.capsule.video/
+categories: [mediaGeneration]
+tags: [proprietary]
+addedAt: 2025-08-10

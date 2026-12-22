@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: StarCoder
+description: Open source code generation model
+website: https://huggingface.co/bigcode/starcoder
+categories: [foundationModels, codeGeneration]
+tags: [opensource]
+addedAt: 2025-08-10

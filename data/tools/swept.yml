@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: SwePT
+description: PR generator
+website: https://github.com/keerthanpg/SwePT
+source: https://github.com/keerthanpg/SwePT
+categories: [versionControl]
+tags: [opensource]
+addedAt: 2025-08-10

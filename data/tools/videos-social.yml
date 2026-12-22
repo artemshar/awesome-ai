@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: videos.social
+description: Turn blogs, PDFs, and prompts into editable faceless videos
+website: https://videos.social/?utm_source=artemshar-awesome-ai&utm_medium=directory&utm_campaign=listing-wave-d
+categories: [mediaGeneration, contentGeneration]
+tags: [proprietary]
+addedAt: 2026-08-23

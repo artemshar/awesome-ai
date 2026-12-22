@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Corgea
+description: Vulnerability detection and fixing
+website: https://corgea.com/
+categories: [infrastructureOperations]
+tags: [proprietary]
+addedAt: 2025-08-10

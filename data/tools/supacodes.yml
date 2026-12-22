@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Supacodes
+description: GitHub documentation automation
+website: https://www.supacodes.com
+categories: [developmentEnvironment]
+tags: [proprietary]
+addedAt: 2025-08-10
