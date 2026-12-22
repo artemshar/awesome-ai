@@ -51,14 +51,14 @@
 - [Claude](https://www.anthropic.com/claude) ⭐ - Anthropic's AI assistant
 - [CodeGeeX](https://codegeex.cn/) - Code-focused language model
 - [CodeLlama](https://ai.meta.com/blog/code-llama-large-language-model-coding/) - Code-specialized version of Llama 2
-- [DeepSeek](https://api-docs.deepseek.com/) ⭐ - DeepSeek creators
+- [DeepSeek](https://api-docs.deepseek.com/) - DeepSeek creators
 - [Gemini](https://deepmind.google/technologies/gemini/) - Google's multimodal model
 - [Google AI for Developers](https://ai.google.dev/) - Gemini creators
 - [GPT-5](https://openai.com/index/introducing-gpt-5/) ⭐ - OpenAI's most advanced system
 - [Llama 2](https://ai.meta.com/llama/) - Meta's open source language model
 - [Magic LTM-1](https://magic.dev/blog/ltm-1) - Specialized model for code generation
 - [OpenAI API](https://platform.openai.com/docs/overview) - ChatGPT creators
-- [Perplexity AI](https://www.perplexity.ai/) - AI-powered search engine and research assistant
+- [Perplexity AI](https://www.perplexity.ai/) ⭐ - AI-powered search engine and research assistant
 - [replit-code-v1-3b](https://huggingface.co/replit/replit-code-v1-3b) - Open source code completion model
 - [StarCoder](https://huggingface.co/bigcode/starcoder) - Open source code generation model
 
@@ -269,7 +269,7 @@
 - [Buildt](https://www.buildt.ai/) - Code search and analysis
 - [DemoGPT](https://github.com/melih-unsal/DemoGPT) - Auto Gen-AI App Generator [![GitHub](https://img.shields.io/github/stars/melih-unsal/DemoGPT?style=flat&logo=github&label=)](https://github.com/melih-unsal/DemoGPT)
 - [DevOpsGPT](https://github.com/kuafuai/DevOpsGPT) - AI-Driven Development Automation [![GitHub](https://img.shields.io/github/stars/kuafuai/DevOpsGPT?style=flat&logo=github&label=)](https://github.com/kuafuai/DevOpsGPT)
-- [Google NotebookLM](https://notebooklm.google) - AI Research Tool & Thinking Partner
+- [Google NotebookLM](https://notebooklm.google) ⭐ - AI Research Tool & Thinking Partner
 - [Health Vietnam](https://healthvietnam.com/en/tools) 🆕 - Open 15-language health reference directory with 5 installable SKILL.md agent skills, zero-auth Remote MCP server (https://healthvietnam.com/mcp), and 16 core (41 total) browser-private clinical calculators (CC BY 4.0, non-diagnostic) [![GitHub](https://img.shields.io/github/stars/healthvietnam/healthvietnam.com?style=flat&logo=github&label=)](https://github.com/healthvietnam/healthvietnam.com)
 - [NextReset](https://nextreset.ai/) - Independent, source-linked Codex reset history and official AI incident references, with a browser-local personal timer; no private account access or timing guarantees
 - [Potpie](https://potpie.ai) - Open Source AI Agents
@@ -386,7 +386,7 @@
 
 Tags cut across categories. Open them on the website to combine with categories and search.
 
-- [Our Favorite](https://artemshar.github.io/awesome-ai/?tags=favorite) (4) - Our favorite AI tools that you must absolutely check out! (maintainers only)
+- [Our Favorite](https://artemshar.github.io/awesome-ai/?tags=favorite) (5) - Our favorite AI tools that you must absolutely check out! (maintainers only)
 - [Open Source](https://artemshar.github.io/awesome-ai/?tags=opensource) (63) - Source code is publicly available (partially or completely)
 - [Proprietary](https://artemshar.github.io/awesome-ai/?tags=proprietary) (157) - Owned by a specific entity, source code is not publicly available
 - [MCP](https://artemshar.github.io/awesome-ai/?tags=mcp) (9) - Ships a Model Context Protocol (MCP) server, so AI agents can use it directly
