@@ -40,3 +40,9 @@ input:checked + .checkboxLabel:hover {
 html[data-theme='dark'] input:checked + .checkboxLabel {
   background-color: hsl(167deg 56% 73% / 10%);
 }
+
+.count {
+  margin-left: 6px;
+  font-size: 0.7rem;
+  opacity: 0.65;
+}

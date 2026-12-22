@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Supermaven
+description: Large context window autocomplete
+website: https://supermaven.com/
+categories: [developmentEnvironment]
+tags: [proprietary]
+addedAt: 2025-08-10

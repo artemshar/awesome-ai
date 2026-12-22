@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Imagen
+description: Google's image generation model
+website: https://imagen.research.google/
+categories: [mediaGeneration]
+tags: [proprietary]
+addedAt: 2025-08-10

@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Bolt.diy
+description: Open source app generator
+website: https://github.com/stackblitz-labs/bolt.diy
+source: https://github.com/stackblitz-labs/bolt.diy
+categories: [appDevelopment]
+tags: [opensource]
+addedAt: 2025-08-10

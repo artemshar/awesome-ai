@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: DALL-E
+description: OpenAI's image generation model
+website: https://openai.com/blog/dall-e/
+categories: [mediaGeneration]
+tags: [proprietary]
+addedAt: 2025-08-10

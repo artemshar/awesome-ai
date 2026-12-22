@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: talk-codebase
+description: CLI chatbot
+website: https://github.com/rsaryev/talk-codebase
+source: https://github.com/rsaryev/talk-codebase
+categories: [codeGeneration]
+tags: [opensource]
+addedAt: 2025-08-10

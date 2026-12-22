@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: shortshort
+description: "Turn one long video into vertical 9:16 shorts with word-by-word captions"
+website: https://www.shortshort.io
+categories: [mediaGeneration, contentGeneration]
+tags: [proprietary]
+addedAt: 2026-09-30

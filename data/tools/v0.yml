@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: v0
+description: UI component generator
+website: https://v0.dev/
+categories: [appDevelopment]
+tags: [proprietary]
+addedAt: 2025-08-10

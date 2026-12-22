@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Hydra II
+description: Commercial music generator
+website: https://rightsify.com/hydra/
+categories: [mediaGeneration]
+tags: [proprietary]
+addedAt: 2025-08-10

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: IBM watsonx Code Assistant
+description: Mainframe modernization
+website: https://www.ibm.com/products/watsonx-code-assistant-z
+categories: [developmentEnvironment]
+tags: [proprietary]
+addedAt: 2025-08-10

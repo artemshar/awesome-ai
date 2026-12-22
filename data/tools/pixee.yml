@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Pixee
+description: Security and code quality automation
+website: https://pixee.ai
+categories: [infrastructureOperations]
+tags: [proprietary]
+addedAt: 2025-08-10

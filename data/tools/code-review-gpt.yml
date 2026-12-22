@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Code Review GPT
+description: Open source PR reviewer
+website: https://github.com/mattzcarey/code-review-gpt
+source: https://github.com/mattzcarey/code-review-gpt
+categories: [versionControl]
+tags: [opensource]
+addedAt: 2025-08-10

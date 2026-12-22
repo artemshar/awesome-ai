@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: CodeFlash AI
+description: Python optimization
+website: https://www.codeflash.ai/
+categories: [pluginsIntegrations]
+tags: [proprietary]
+addedAt: 2025-08-10

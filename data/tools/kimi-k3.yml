@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Kimi K3
+description: Open-weight multimodal agentic model for long-horizon coding, knowledge work, and reasoning
+website: https://github.com/MoonshotAI/Kimi-K3
+source: https://github.com/MoonshotAI/Kimi-K3
+categories: [developmentEnvironment]
+tags: [opensource]
+addedAt: 2026-09-30

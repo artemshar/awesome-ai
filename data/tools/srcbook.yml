@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Srcbook
+description: TypeScript app development
+website: https://github.com/srcbookdev/srcbook
+source: https://github.com/srcbookdev/srcbook
+categories: [appDevelopment]
+tags: [opensource]
+addedAt: 2025-08-10

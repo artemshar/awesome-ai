@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: GPT Engineer
+description: Repository generator
+website: https://github.com/AntonOsika/gpt-engineer
+source: https://github.com/AntonOsika/gpt-engineer
+categories: [pluginsIntegrations]
+tags: [opensource]
+addedAt: 2025-08-10

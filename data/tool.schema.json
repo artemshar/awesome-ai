@@ -1,0 +1,75 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Awesome AI tool",
+  "description": "One entry of the Awesome AI list. Guide: https://github.com/artemshar/awesome-ai/blob/main/CONTRIBUTING.md",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["title", "description", "website", "categories", "tags"],
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Display name of the tool",
+      "minLength": 1,
+      "maxLength": 60
+    },
+    "description": {
+      "type": "string",
+      "description": "One or two plain sentences about what the tool does, no marketing hype",
+      "minLength": 10,
+      "maxLength": 300
+    },
+    "website": {
+      "type": "string",
+      "description": "Official website URL",
+      "pattern": "^https?://"
+    },
+    "source": {
+      "type": ["string", "null"],
+      "description": "Source code repository URL, only for open source tools",
+      "pattern": "^https?://"
+    },
+    "categories": {
+      "type": "array",
+      "description": "1-3 categories, the first one is the main category (defines the README section)",
+      "minItems": 1,
+      "maxItems": 4,
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "foundationModels",
+          "developmentEnvironment",
+          "appDevelopment",
+          "mediaGeneration",
+          "businessProductivity",
+          "infrastructureOperations",
+          "researchEducation",
+          "versionControl",
+          "codeGeneration",
+          "pluginsIntegrations",
+          "contentGeneration",
+          "projectManagement",
+          "aiAgentsWorkflows"
+        ]
+      }
+    },
+    "tags": {
+      "type": "array",
+      "description": "Exactly one of opensource / proprietary, plus mcp if the tool ships an MCP server. favorite is maintainers only.",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "enum": ["favorite", "opensource", "proprietary", "mcp"]
+      }
+    },
+    "preview": {
+      "type": ["string", "null"],
+      "description": "Preview image URL. Omit to use an automatic screenshot of the website",
+      "pattern": "^https?://"
+    },
+    "addedAt": {
+      "type": "string",
+      "description": "Date the tool was added (YYYY-MM-DD). Filled in automatically after merge, do not set it yourself",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    }
+  }
+}

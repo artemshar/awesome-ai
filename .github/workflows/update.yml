@@ -1,0 +1,64 @@
+name: Update README and website
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/**"
+      - "scripts/**"
+      - "src/**"
+      - "README.md"
+  schedule:
+    # Daily, so "New this month" drops tools older than 30 days
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-readme-and-site
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci
+
+      - name: Configure git
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Stamp addedAt on new tools
+        run: npm run stamp-added-at
+
+      - name: Generate README
+        run: npm run generate-readme
+
+      - name: Commit changes
+        run: |
+          git add README.md data/tools
+          if git diff --cached --quiet; then
+            echo "Nothing to commit"
+          else
+            git commit -m "chore: update README and addedAt dates [skip ci]"
+            git push
+          fi
+
+      - name: Deploy website to gh-pages
+        env:
+          # Only used in the https remote URL together with the token
+          GIT_USER: x-access-token
+          GIT_PASS: ${{ secrets.GITHUB_TOKEN }}
+        run: npm run deploy

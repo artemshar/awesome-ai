@@ -1,12 +1,13 @@
-import {useCallback, useMemo} from 'react';
+import {useCallback, useEffect, useMemo} from 'react';
 import {translate} from '@docusaurus/Translate';
+import {useHistory, useLocation} from '@docusaurus/router';
 import {
   usePluralForm,
   useQueryString,
   useQueryStringList,
 } from '@docusaurus/theme-common';
-import type {TagType, AwesomeAI} from '@site/src/data/types';
-import {sortedAwesomeAI} from '@site/src/data/awesome-ai-list';
+import type {CategoryType, TagType, AwesomeAI} from '@site/src/data/types';
+import {sortedAwesomeAI, CategoryList} from '@site/src/data/awesome-ai-list';
 
 export function useSearchName() {
   return useQueryString('name');
@@ -14,6 +15,34 @@ export function useSearchName() {
 
 export function useTags() {
   return useQueryStringList('tags');
+}
+
+export function useCategories() {
+  return useQueryStringList('categories');
+}
+
+/**
+ * Categories used to be tags, so old links look like `?tags=mediaGeneration`.
+ * Moves such values to `?categories=` once on load.
+ */
+export function useLegacyCategoryLinks() {
+  const location = useLocation();
+  const history = useHistory();
+  useEffect(() => {
+    const params = new URLSearchParams(location.search);
+    const tags = params.getAll('tags');
+    const legacy = tags.filter((tag) => CategoryList.includes(tag as CategoryType));
+    if (legacy.length === 0) {
+      return;
+    }
+    params.delete('tags');
+    tags.filter((tag) => !legacy.includes(tag)).forEach((tag) => params.append('tags', tag));
+    const categories = params.getAll('categories');
+    legacy
+      .filter((category) => !categories.includes(category))
+      .forEach((category) => params.append('categories', category));
+    history.replace({...location, search: params.toString()});
+  }, [location, history]);
 }
 
 type Operator = 'OR' | 'AND';
@@ -28,38 +57,41 @@ export function useOperator() {
   return [operator, toggleOperator] as const;
 }
 
+function matches<T extends string>(selected: T[], values: T[], operator: Operator) {
+  if (selected.length === 0) {
+    return true;
+  }
+  return operator === 'AND'
+    ? selected.every((value) => values.includes(value))
+    : selected.some((value) => values.includes(value));
+}
+
 function filterProjects({
   projects,
+  categories,
   tags,
   operator,
   searchName,
 }: {
   projects: AwesomeAI[];
+  categories: CategoryType[];
   tags: TagType[];
   operator: Operator;
   searchName: string | null;
 }) {
-  if (searchName) {
-    // eslint-disable-next-line no-param-reassign
-    projects = projects.filter((project) =>
-      project.title.toLowerCase().includes(searchName.toLowerCase()),
-    );
-  }
-  if (tags.length === 0) {
-    return projects;
-  }
-  return projects.filter((project) => {
-    if (project.tags.length === 0) {
-      return false;
-    }
-    if (operator === 'AND') {
-      return tags.every((tag) => project.tags.includes(tag));
-    }
-    return tags.some((tag) => project.tags.includes(tag));
-  });
+  const query = searchName?.trim().toLowerCase();
+  return projects.filter(
+    (project) =>
+      (!query ||
+        project.title.toLowerCase().includes(query) ||
+        project.description.toLowerCase().includes(query)) &&
+      matches(categories, project.categories, operator) &&
+      matches(tags, project.tags, operator),
+  );
 }
 
 export function useFilteredProjects() {
+  const [categories] = useCategories();
   const [tags] = useTags();
   const [searchName] = useSearchName();
   const [operator] = useOperator();
@@ -67,11 +99,12 @@ export function useFilteredProjects() {
     () =>
       filterProjects({
         projects: sortedAwesomeAI,
+        categories: categories as CategoryType[],
         tags: tags as TagType[],
         operator,
         searchName,
       }),
-    [tags, operator, searchName],
+    [categories, tags, operator, searchName],
   );
 }
 

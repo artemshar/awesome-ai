@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: mubert
+description: Music generator
+website: https://mubert.com/
+categories: [mediaGeneration]
+tags: [proprietary]
+addedAt: 2025-08-10

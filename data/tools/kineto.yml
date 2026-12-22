@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Kineto
+description: GPT-5 based platform by JetBrains that helps create, deploy, and maintain ready-to-use websites and apps (waitlist)
+website: https://blog.jetbrains.com/kineto/2025/08/make-your-ideas-clickable-with-kineto-by-jetbrains/
+categories: [appDevelopment]
+tags: [proprietary]
+addedAt: 2025-08-10

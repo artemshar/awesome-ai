@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Replit
+description: Web-based IDE with cloud environments and AI assistance
+website: https://replit.com/
+categories: [developmentEnvironment]
+tags: [proprietary]
+addedAt: 2025-08-10

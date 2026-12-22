@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: CodeWP
+description: WordPress development tools
+website: https://codewp.ai/
+categories: [appDevelopment]
+tags: [proprietary]
+addedAt: 2025-08-10

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: GitFluence
+description: Git command generator
+website: https://www.gitfluence.com/
+categories: [versionControl]
+tags: [proprietary]
+addedAt: 2025-08-10

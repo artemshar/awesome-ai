@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Shell Whiz
+description: Shell command assistant
+website: https://github.com/beimzhan/shell-whiz
+source: https://github.com/beimzhan/shell-whiz
+categories: [codeGeneration]
+tags: [opensource]
+addedAt: 2025-08-10

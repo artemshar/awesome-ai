@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Smol Developer
+description: Repository generator
+website: https://github.com/smol-ai/developer
+source: https://github.com/smol-ai/developer
+categories: [pluginsIntegrations]
+tags: [opensource]
+addedAt: 2025-08-10

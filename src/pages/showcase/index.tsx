@@ -13,8 +13,10 @@ import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
 
 import ShowcaseSearchBar from '@site/src/pages/showcase/_components/ShowcaseSearchBar';
+import {ADD_TOOL_URL, CONTRIBUTING_URL} from '@site/src/data/links';
 import ShowcaseCards from './_components/ShowcaseCards';
 import ShowcaseFilters from './_components/ShowcaseFilters';
+import {useLegacyCategoryLinks} from './_utils';
 
 import styles from './index.module.css';
 import clsx from 'clsx';
@@ -29,11 +31,20 @@ function ShowcaseHeader() {
     <section className={clsx("margin-top--lg margin-bottom--lg text--center ", styles.showcaseHeader)}>
       <Heading as="h1">{TITLE}</Heading>
       <p>{DESCRIPTION}</p>
+      <div className={styles.headerButtons}>
+        <Link className="button button--primary" href={ADD_TOOL_URL}>
+          <Translate id="showcase.header.addTool">+ Add your tool</Translate>
+        </Link>
+        <Link className="button button--secondary" href={CONTRIBUTING_URL}>
+          <Translate id="showcase.header.howToContribute">How to contribute</Translate>
+        </Link>
+      </div>
     </section>
   );
 }
 
 export const Showcase = () => {
+  useLegacyCategoryLinks();
   return (
     <>
       <ShowcaseHeader />

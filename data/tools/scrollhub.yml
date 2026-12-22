@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: ScrollHub
+description: Website generator
+website: https://github.com/breck7/ScrollHub
+source: https://github.com/breck7/ScrollHub
+categories: [appDevelopment]
+tags: [opensource]
+addedAt: 2025-08-10

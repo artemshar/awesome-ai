@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Uizard
+description: AI-powered UI design tool
+website: https://uizard.io/
+categories: [appDevelopment]
+tags: [proprietary]
+addedAt: 2025-08-10

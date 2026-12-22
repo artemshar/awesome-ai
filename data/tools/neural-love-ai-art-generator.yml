@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: neural.love/ai-art-generator
+description: AI art generation
+website: https://neural.love/ai-art-generator
+categories: [mediaGeneration]
+tags: [proprietary]
+addedAt: 2025-08-10

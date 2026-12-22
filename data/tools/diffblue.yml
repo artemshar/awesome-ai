@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: DiffBlue
+description: Java unit test generation
+website: https://www.diffblue.com/
+categories: [developmentEnvironment]
+tags: [proprietary]
+addedAt: 2025-08-10

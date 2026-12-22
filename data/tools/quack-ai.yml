@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Quack AI
+description: Coding guidelines assistant
+website: https://www.quackai.com/
+categories: [developmentEnvironment]
+tags: [proprietary]
+addedAt: 2025-08-10

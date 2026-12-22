@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Nova
+description: CI bot for PRs
+website: https://www.trynova.ai/
+categories: [versionControl]
+tags: [proprietary]
+addedAt: 2025-08-10

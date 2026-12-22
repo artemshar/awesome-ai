@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: DeepUnit
+description: Unit test generation
+website: https://www.deepunit.ai/
+categories: [developmentEnvironment]
+tags: [proprietary]
+addedAt: 2025-08-10

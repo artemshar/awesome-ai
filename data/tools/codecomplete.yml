@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: CodeComplete
+description: Enterprise completion assistant
+website: https://codecomplete.ai/
+categories: [infrastructureOperations]
+tags: [proprietary]
+addedAt: 2025-08-10

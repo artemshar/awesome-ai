@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Wren AI
+description: SQL AI Agent
+website: https://getwren.ai/oss
+categories: [appDevelopment]
+tags: [opensource]
+addedAt: 2025-08-10

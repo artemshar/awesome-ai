@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: PhotoOmni
+description: Passport and visa photo preparation with country-specific compliance checks and optional expert review
+website: https://photoomni.com/en
+categories: [mediaGeneration]
+tags: [proprietary]
+addedAt: 2026-09-30

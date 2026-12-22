@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Glowbom
+description: Multi-platform app generator
+website: https://glowbom.com/
+categories: [appDevelopment]
+tags: [proprietary]
+addedAt: 2025-08-10

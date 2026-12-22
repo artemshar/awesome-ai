@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Google AI for Developers
+description: Gemini creators
+website: https://ai.google.dev/
+categories: [foundationModels]
+tags: [proprietary]
+addedAt: 2025-08-10

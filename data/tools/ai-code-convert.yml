@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: AI Code Convert
+description: Code translation
+website: https://aicodeconvert.com/
+categories: [codeGeneration]
+tags: [proprietary]
+addedAt: 2025-08-10

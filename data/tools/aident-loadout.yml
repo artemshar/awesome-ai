@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Aident Loadout
+description: Hosted MCP server and CLI that gives coding agents app connections and skills, with credentials kept in a vault and actions written to an audit log
+website: https://aident.ai
+categories: [aiAgentsWorkflows, pluginsIntegrations]
+tags: [proprietary, mcp]
+addedAt: 2026-10-20

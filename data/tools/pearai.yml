@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: PearAI
+description: Open source VS Code fork with AI features
+website: https://trypear.ai/
+categories: [developmentEnvironment]
+tags: [opensource]
+addedAt: 2025-08-10

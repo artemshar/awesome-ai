@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: GPT-5
+description: OpenAI's most advanced system
+website: https://openai.com/index/introducing-gpt-5/
+categories: [foundationModels]
+tags: [favorite, proprietary]
+addedAt: 2025-08-26

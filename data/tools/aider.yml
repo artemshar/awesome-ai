@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Aider
+description: Repository modification
+website: https://github.com/paul-gauthier/aider
+source: https://github.com/paul-gauthier/aider
+categories: [pluginsIntegrations]
+tags: [opensource]
+addedAt: 2025-08-10

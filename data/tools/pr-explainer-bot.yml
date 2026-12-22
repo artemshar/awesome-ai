@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: PR Explainer Bot
+description: PR explanation generator
+website: https://pr-explainer-bot.web.app/
+categories: [versionControl]
+tags: [opensource]
+addedAt: 2025-08-10

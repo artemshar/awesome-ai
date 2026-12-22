@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Langflow
+description: Open-source visual builder for designing and running AI agents and workflows, including a desktop app
+website: https://www.langflow.org/desktop/
+source: https://github.com/langflow-ai/langflow
+categories: [aiAgentsWorkflows, pluginsIntegrations]
+tags: [opensource]
+addedAt: 2026-10-21

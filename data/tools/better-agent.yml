@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Better Agents
+description: CLI tool and a set of standards for agent building
+website: https://github.com/langwatch/better-agents
+source: https://github.com/langwatch/better-agents
+categories: [developmentEnvironment, aiAgentsWorkflows, projectManagement]
+tags: [opensource]
+addedAt: 2026-12-22

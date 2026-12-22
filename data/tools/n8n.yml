@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: n8n
+description: AI workflow automation to implement multi-step AI agents and integrate apps
+website: https://n8n.io/
+source: https://github.com/n8n-io/n8n
+categories: [aiAgentsWorkflows]
+tags: [proprietary]
+addedAt: 2025-08-27

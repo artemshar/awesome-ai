@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: GPTGeminiGrok.AI
+description: Browser workspace for GPT, Gemini, Grok, Claude, and AI image workflows
+website: https://trygrokai.asia/
+categories: [businessProductivity, mediaGeneration]
+tags: [proprietary]
+addedAt: 2026-08-03

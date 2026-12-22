@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Tempo
+description: React interface editor
+website: https://www.tempolabs.ai/
+categories: [appDevelopment]
+tags: [proprietary]
+addedAt: 2025-08-10

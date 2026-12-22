@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Wandb.ai
+description: The AI developer platform to build AI agents, applications, and models with confidence
+website: https://wandb.ai/site
+categories: [pluginsIntegrations]
+tags: [proprietary]
+addedAt: 2025-08-13

@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: generative.fm
+description: Generative music
+website: https://generative.fm/
+categories: [mediaGeneration]
+tags: [opensource]
+addedAt: 2025-08-10

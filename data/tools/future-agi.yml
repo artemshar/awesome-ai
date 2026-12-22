@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Future AGI
+description: Open-source platform for simulating, evaluating, tracing, and guardrailing LLM and AI agent applications
+website: https://futureagi.com/
+source: https://github.com/future-agi/future-agi
+categories: [infrastructureOperations, aiAgentsWorkflows]
+tags: [opensource]
+addedAt: 2026-10-20

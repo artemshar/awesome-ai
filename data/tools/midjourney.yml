@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: MidJourney
+description: AI image generation
+website: https://www.midjourney.com
+categories: [mediaGeneration]
+tags: [proprietary]
+addedAt: 2025-08-10

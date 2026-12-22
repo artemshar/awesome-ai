@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: objekto.io
+description: "Turns a few words, a photo or a sketch into a real object: AI designs a print-ready multi-part 3D model with an exploded view and assembly guide, then an industrial workshop 3D prints and delivers it (France only for now)"
+website: https://objekto.io/en
+categories: [mediaGeneration]
+tags: [proprietary]
+addedAt: 2026-12-21

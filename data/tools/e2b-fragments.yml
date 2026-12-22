@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: e2b_Fragments
+description: AI application deployment platform
+website: https://fragments.e2b.dev/
+categories: [appDevelopment, infrastructureOperations]
+tags: [proprietary]
+addedAt: 2025-08-10

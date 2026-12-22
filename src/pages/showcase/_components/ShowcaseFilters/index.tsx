@@ -2,8 +2,14 @@ import type {ReactNode, CSSProperties} from 'react';
 import clsx from 'clsx';
 import Translate from '@docusaurus/Translate';
 import FavoriteIcon from '@site/src/pages/showcase/_components/FavoriteIcon';
-import {Tags, TagList} from '@site/src/data/awesome-ai-list';
-import {type TagType} from '@site/src/data/types';
+import {
+  Categories,
+  CategoryList,
+  Tags,
+  TagList,
+  sortedAwesomeAI,
+} from '@site/src/data/awesome-ai-list';
+import type {CategoryType, TagType} from '@site/src/data/types';
 import Heading from '@theme/Heading';
 import ShowcaseTagSelect from '../ShowcaseTagSelect';
 import OperatorButton from '../OperatorButton';
@@ -11,6 +17,20 @@ import ClearAllButton from '../ClearAllButton';
 import {useFilteredProjects, useSiteCountPlural} from '../../_utils';
 
 import styles from './styles.module.css';
+
+const categoryCounts = Object.fromEntries(
+  CategoryList.map((category) => [
+    category,
+    sortedAwesomeAI.filter((tool) => tool.categories.includes(category)).length,
+  ]),
+) as Record<CategoryType, number>;
+
+const tagCounts = Object.fromEntries(
+  TagList.map((tag) => [
+    tag,
+    sortedAwesomeAI.filter((tool) => tool.tags.includes(tag)).length,
+  ]),
+) as Record<TagType, number>;
 
 function TagCircleIcon({color, style}: {color: string; style?: CSSProperties}) {
   return (
@@ -26,25 +46,37 @@ function TagCircleIcon({color, style}: {color: string; style?: CSSProperties}) {
   );
 }
 
-function ShowcaseTagListItem({tag}: {tag: TagType}) {
+function CategoryListItem({category}: {category: CategoryType}) {
+  const {label, description, color} = Categories[category];
+  return (
+    <li className={styles.tagListItem}>
+      <ShowcaseTagSelect
+        param="categories"
+        value={category}
+        label={label}
+        description={description}
+        count={categoryCounts[category]}
+        icon={<TagCircleIcon color={color} style={{marginLeft: 8}} />}
+      />
+    </li>
+  );
+}
+
+function TagListItem({tag}: {tag: TagType}) {
   const {label, description, color} = Tags[tag];
   return (
     <li className={styles.tagListItem}>
       <ShowcaseTagSelect
-        tag={tag}
+        param="tags"
+        value={tag}
         label={label}
         description={description}
+        count={tagCounts[tag]}
         icon={
           tag === 'favorite' ? (
             <FavoriteIcon size="small" style={{marginLeft: 8}} />
           ) : (
-            <TagCircleIcon
-              color={color}
-              style={{
-                backgroundColor: color,
-                marginLeft: 8,
-              }}
-            />
+            <TagCircleIcon color={color} style={{marginLeft: 8}} />
           )
         }
       />
@@ -52,13 +84,14 @@ function ShowcaseTagListItem({tag}: {tag: TagType}) {
   );
 }
 
-function ShowcaseTagList() {
+function FilterGroup({title, children}: {title: ReactNode; children: ReactNode}) {
   return (
-    <ul className={clsx('clean-list', styles.tagList)}>
-      {TagList.map((tag) => {
-        return <ShowcaseTagListItem key={tag} tag={tag} />;
-      })}
-    </ul>
+    <div className={styles.filterGroup}>
+      <Heading as="h3" className={styles.filterGroupTitle}>
+        {title}
+      </Heading>
+      <ul className={clsx('clean-list', styles.tagList)}>{children}</ul>
+    </div>
   );
 }
 
@@ -98,7 +131,16 @@ export default function ShowcaseFilters(): ReactNode {
     <section className={clsx("container margin-top--l margin-bottom--lg", styles.headingContainer)}>
       <span className={styles.headingCount}>{siteCountPlural(filteredProjects.length)}</span>
       <HeadingRow />
-      <ShowcaseTagList />
+      <FilterGroup title={<Translate id="showcase.filters.categories">Categories</Translate>}>
+        {CategoryList.map((category) => (
+          <CategoryListItem key={category} category={category} />
+        ))}
+      </FilterGroup>
+      <FilterGroup title={<Translate id="showcase.filters.tags">Tags</Translate>}>
+        {TagList.map((tag) => (
+          <TagListItem key={tag} tag={tag} />
+        ))}
+      </FilterGroup>
     </section>
   );
 }

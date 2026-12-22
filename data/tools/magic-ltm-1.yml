@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Magic LTM-1
+description: Specialized model for code generation
+website: https://magic.dev/blog/ltm-1
+categories: [foundationModels, codeGeneration]
+tags: [proprietary]
+addedAt: 2025-08-10

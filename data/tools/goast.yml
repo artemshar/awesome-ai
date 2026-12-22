@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Goast
+description: Error log analyzer
+website: https://goast.ai/
+categories: [versionControl]
+tags: [proprietary]
+addedAt: 2025-08-10

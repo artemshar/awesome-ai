@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Sweep
+description: AI junior dev
+website: https://github.com/sweepai/sweep
+source: https://github.com/sweepai/sweep
+categories: [versionControl]
+tags: [opensource]
+addedAt: 2025-08-10

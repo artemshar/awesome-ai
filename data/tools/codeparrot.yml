@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: CodeParrot
+description: Figma to frontend code
+website: https://www.codeparrot.ai/
+categories: [appDevelopment]
+tags: [proprietary]
+addedAt: 2025-08-10

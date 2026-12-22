@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: voicetoinstrument.com
+description: AI-powered tool to convert voice recordings into instrumental tracks for music production
+website: https://voicetoinstrument.com
+categories: [mediaGeneration]
+tags: [proprietary]
+addedAt: 2026-05-01

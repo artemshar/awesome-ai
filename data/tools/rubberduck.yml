@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Rubberduck
+description: Open source chat assistant
+website: https://github.com/rubberduck-ai/rubberduck-vscode
+source: https://github.com/rubberduck-ai/rubberduck-vscode
+categories: [developmentEnvironment]
+tags: [opensource]
+addedAt: 2025-08-10

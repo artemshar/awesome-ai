@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: README-AI
+description: README generator
+website: https://github.com/eli64s/readme-ai
+source: https://github.com/eli64s/readme-ai
+categories: [developmentEnvironment]
+tags: [opensource]
+addedAt: 2025-08-10

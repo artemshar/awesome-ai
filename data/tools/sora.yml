@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Sora
+description: AI video generation
+website: https://sora.com/
+categories: [mediaGeneration]
+tags: [proprietary]
+addedAt: 2025-08-10

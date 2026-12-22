@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Buildt
+description: Code search and analysis
+website: https://www.buildt.ai/
+categories: [researchEducation]
+tags: [proprietary]
+addedAt: 2025-08-10

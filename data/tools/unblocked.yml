@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Unblocked
+description: Knowledge management and collaboration
+website: https://getunblocked.com/
+categories: [businessProductivity, projectManagement]
+tags: [proprietary]
+addedAt: 2025-08-10

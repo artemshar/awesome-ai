@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: OrkasVideoStudio
+description: MIT-licensed, local-first TypeScript CLI and MCP toolkit for coding agents to compose, edit, generate, and assemble videos from editable plan.json timelines
+website: https://github.com/Orkas-AI/Orkas-VideoStudio
+source: https://github.com/Orkas-AI/Orkas-VideoStudio
+categories: [mediaGeneration, pluginsIntegrations]
+tags: [opensource, mcp]
+addedAt: 2026-09-30

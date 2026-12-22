@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Orbi
+description: "Open-source (AGPL-3.0) coding agent for GitHub: label an Issue and it implements the change in an isolated worktree, runs tests, opens a PR, and merges after a separate AI review"
+website: https://orbi.build/?ref=dir-artemshar
+source: https://github.com/orbi-build/orbi
+categories: [aiAgentsWorkflows, versionControl, codeGeneration]
+tags: [opensource]
+addedAt: 2026-12-21

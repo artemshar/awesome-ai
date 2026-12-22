@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: YYLO
+description: Open source npm CLI that orchestrates coding agents across git worktrees with Kanban task management, typed merge flows, and agent skill packs
+website: https://github.com/yylo-dev/yylo
+source: https://github.com/yylo-dev/yylo
+categories: [developmentEnvironment, aiAgentsWorkflows, projectManagement]
+tags: [opensource]
+addedAt: 2026-10-05

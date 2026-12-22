@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Pico
+description: End-to-end micro app generator
+website: https://picoapps.xyz
+categories: [appDevelopment]
+tags: [proprietary]
+addedAt: 2025-08-10

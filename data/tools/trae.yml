@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: trae
+description: Adaptive AI IDE for enhanced productivity
+website: https://www.trae.ai/
+categories: [developmentEnvironment]
+tags: [proprietary]
+addedAt: 2025-08-10
