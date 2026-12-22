@@ -4,19 +4,19 @@
 
 > A curated list of AI tools, platforms, and resources for developers, creators, and businesses.
 
-**223 tools** in **12 categories**. Search and filter them on the **[website](https://artemshar.github.io/awesome-ai/)**.
+**224 tools** in **12 categories**. Search and filter them on the **[website](https://artemshar.github.io/awesome-ai/)**.
 
 [![Add your tool](https://img.shields.io/badge/%2B_Add_your_tool-2ea44f?style=for-the-badge)](https://github.com/artemshar/awesome-ai/new/main/data/tools?filename=your-tool-name.yml&value=%23%20yaml-language-server%3A%20%24schema%3D..%2Ftool.schema.json%0A%23%201.%20Rename%20the%20file%20above%20to%20%3Cyour-tool-name%3E.yml%3A%20lowercase%20letters%2C%20digits%20and%20dashes%0A%23%202.%20Fill%20in%20the%20fields%2C%20then%20press%20%22Commit%20changes...%22%20and%20%22Propose%20changes%22%0A%23%20Guide%3A%20https%3A%2F%2Fgithub.com%2Fartemshar%2Fawesome-ai%2Fblob%2Fmain%2FCONTRIBUTING.md%0Atitle%3A%20Your%20Tool%0Adescription%3A%20One%20or%20two%20plain%20sentences%20about%20what%20the%20tool%20does%0Awebsite%3A%20https%3A%2F%2Fexample.com%0A%23%20source%3A%20https%3A%2F%2Fgithub.com%2Fyou%2Fyour-tool%20%20%23%20uncomment%20if%20the%20code%20is%20public%0Acategories%3A%20%5BdevelopmentEnvironment%5D%20%20%23%201-3%20categories%2C%20the%20first%20one%20is%20the%20main%0Atags%3A%20%5Bproprietary%5D%20%20%23%20opensource%20or%20proprietary%2C%20plus%20mcp%20if%20it%20ships%20an%20MCP%20server%0A)
 [![Browse the website](https://img.shields.io/badge/Browse_the_website-1f6feb?style=for-the-badge)](https://artemshar.github.io/awesome-ai/)
 
 ## Contents
 
-- [🌱 New this month](#-new-this-month) (20)
+- [🌱 New this month](#-new-this-month) (21)
 - [Foundation Models](#foundation-models) (14)
 - [Development Environment](#development-environment) (50)
 - [Application Development](#application-development) (26)
 - [Media Generation](#media-generation) (47)
-- [Business & Productivity](#business--productivity) (16)
+- [Business & Productivity](#business--productivity) (17)
 - [Infrastructure & Operations](#infrastructure--operations) (5)
 - [Research & Education](#research--education) (10)
 - [Version Control](#version-control) (20)
@@ -38,6 +38,7 @@
 - [Better Agents](https://github.com/langwatch/better-agents) - CLI tool and a set of standards for agent building · *Development Environment* [![GitHub](https://img.shields.io/github/stars/langwatch/better-agents?style=flat&logo=github&label=)](https://github.com/langwatch/better-agents)
 - [ChatSequel](https://chromewebstore.google.com/detail/cdkihfdcmchokmfbpeglffiiknmmjdcj) - Free Chrome extension that automatically continues ChatGPT replies after a set delay, with per-tab controls and a handoff summary for moving long chats to a new one · *Plugins & Integrations*
 - [Enterprise Ego](https://enterpriseego.cafeboon.com) - Keeps company AI conversations from Claude, ChatGPT, and Microsoft 365 Copilot in the company's own storage, so the whole team's AI can reuse that knowledge · *Business & Productivity*
+- [Google News Scraper (Apify)](https://apify.com/johnvc/googlenewsapi) - Searches Google News by keyword and returns article headlines, sources, dates and links as structured data for news monitoring and research. · *Business & Productivity*
 - [Imagera](https://imagera.ai) - AI studio to create and edit images, video, voice, and music with many models side by side, with Character IDs that keep faces and products consistent across shots · *Media Generation*
 - [Reletter](https://aiedittextinimage.com) - Replaces existing text in screenshots, menus, and product photos in the browser, with an AI redraw mode for textured or styled lettering · *Media Generation*
 - [TinyMusic](https://tinymusic.ai) - AI song generator that turns a text prompt or lyrics into a full track with vocals or an instrumental, with chat-based edits and watermark-free MP3/WAV export · *Media Generation*
@@ -232,13 +233,14 @@
 ## Business & Productivity
 
 <details open>
-<summary>Content generation, project management, and workflow automation tools · <b>16 tools</b> · <a href="https://artemshar.github.io/awesome-ai/?categories=businessProductivity">filter on the website</a></summary>
+<summary>Content generation, project management, and workflow automation tools · <b>17 tools</b> · <a href="https://artemshar.github.io/awesome-ai/?categories=businessProductivity">filter on the website</a></summary>
 
 - [Alter Ego](https://cloudalterego.cafeboon.com) 🆕 - MCP server that gives ChatGPT, Claude, Gemini, and other AI chats shared rules, a profile, and work history stored as plain files in your own cloud storage
 - [Autoposting](https://autoposting.ai) - AI social media manager that writes in your voice, clips long video, and schedules to five networks
 - [CareJobs](https://carejobs.now/tools) - 30+ free AI career tools for healthcare workers and hiring managers, including cover letters, resume checks, interview practice, job scam checks, and offer comparison. No sign-up
 - [Enterprise Ego](https://enterpriseego.cafeboon.com) 🆕 - Keeps company AI conversations from Claude, ChatGPT, and Microsoft 365 Copilot in the company's own storage, so the whole team's AI can reuse that knowledge
 - [Fine](https://fine.dev/) - AI-powered development workflow
+- [Google News Scraper (Apify)](https://apify.com/johnvc/googlenewsapi) 🆕 - Searches Google News by keyword and returns article headlines, sources, dates and links as structured data for news monitoring and research.
 - [GPTGeminiGrok.AI](https://trygrokai.asia/) - Browser workspace for GPT, Gemini, Grok, Claude, and AI image workflows
 - [Grit](https://app.grit.io) - GitHub-integrated maintenance automation
 - [Handy](https://handy.computer) - Open-source, offline speech-to-text desktop app that transcribes locally and pastes the text into any field [![GitHub](https://img.shields.io/github/stars/cjpais/handy?style=flat&logo=github&label=)](https://github.com/cjpais/handy)
@@ -401,8 +403,8 @@ Tags cut across categories. Open them on the website to combine with categories 
 
 - [Our Favorite](https://artemshar.github.io/awesome-ai/?tags=favorite) (5) - Our favorite AI tools that you must absolutely check out! (maintainers only)
 - [Open Source](https://artemshar.github.io/awesome-ai/?tags=opensource) (66) - Source code is publicly available (partially or completely)
-- [Proprietary](https://artemshar.github.io/awesome-ai/?tags=proprietary) (157) - Owned by a specific entity, source code is not publicly available
-- [MCP](https://artemshar.github.io/awesome-ai/?tags=mcp) (13) - Ships a Model Context Protocol (MCP) server, so AI agents can use it directly
+- [Proprietary](https://artemshar.github.io/awesome-ai/?tags=proprietary) (158) - Owned by a specific entity, source code is not publicly available
+- [MCP](https://artemshar.github.io/awesome-ai/?tags=mcp) (14) - Ships a Model Context Protocol (MCP) server, so AI agents can use it directly
 
 ## Contributing
 
