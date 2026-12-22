@@ -8,22 +8,17 @@
 import type {ReactNode} from 'react';
 import clsx from 'clsx';
 import Translate from '@docusaurus/Translate';
-import {sortedAwesomeAI} from '@site/src/data/awesome-ai-list';
+import {isNewTool, sortedAwesomeAI} from '@site/src/data/awesome-ai-list';
 import {type AwesomeAI} from '@site/src/data/types';
 import Heading from '@theme/Heading';
-import FavoriteIcon from '../FavoriteIcon';
 import ShowcaseCard from '../ShowcaseCard';
 import {useFilteredProjects} from '../../_utils';
 
 import styles from './styles.module.css';
 
-const favoriteProjects = sortedAwesomeAI.filter((awesomeAI) =>
-  awesomeAI.tags.includes('favorite'),
-);
-
-const otherProjects = sortedAwesomeAI.filter(
-  (awesomeAI) => !awesomeAI.tags.includes('favorite'),
-);
+const newProjects = sortedAwesomeAI
+  .filter((awesomeAI) => isNewTool(awesomeAI))
+  .sort((a, b) => b.addedAt.localeCompare(a.addedAt));
 
 function HeadingNoResult() {
   return (
@@ -33,11 +28,10 @@ function HeadingNoResult() {
   );
 }
 
-function HeadingFavorites() {
+function HeadingNewProjects() {
   return (
-    <Heading as="h2" className={styles.headingFavorites}>
-      <Translate id="showcase.favoritesList.title">Our favorites</Translate>
-      <FavoriteIcon size="large" style={{marginLeft: '1rem'}} />
+    <Heading as="h2">
+      <Translate id="showcase.newList.title">🆕 New this month</Translate>
     </Heading>
   );
 }
@@ -56,7 +50,7 @@ function CardList({heading, items}: {heading?: ReactNode; items: AwesomeAI[]}) {
       {heading}
       <ul className={clsx('clean-list', styles.cardList)}>
         {items.map((item) => (
-          <ShowcaseCard key={item.title} awesomeAI={item} />
+          <ShowcaseCard key={item.slug} awesomeAI={item} />
         ))}
       </ul>
     </div>
@@ -84,11 +78,13 @@ export default function ShowcaseCards() {
     <section className="margin-top--lg margin-bottom--xl">
       {filteredProjects.length === sortedAwesomeAI.length ? (
         <>
-          {/* <div className={styles.showcaseFavorite}>
-            <CardList heading={<HeadingFavorites />} items={favoriteProjects} />
-          </div> */}
+          {newProjects.length > 0 && (
+            <div className="margin-top--lg">
+              <CardList heading={<HeadingNewProjects />} items={newProjects} />
+            </div>
+          )}
           <div className="margin-top--lg">
-            <CardList heading={<HeadingAllProjects />} items={otherProjects} />
+            <CardList heading={<HeadingAllProjects />} items={sortedAwesomeAI} />
           </div>
         </>
       ) : (

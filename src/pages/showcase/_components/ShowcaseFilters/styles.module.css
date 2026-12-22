@@ -40,6 +40,19 @@
   margin-left: 8px;
 }
 
+.filterGroup {
+  margin-top: 0.75rem;
+}
+
+.filterGroupTitle {
+  margin-bottom: 0;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--ifm-color-emphasis-700);
+}
+
 .tagList {
   display: flex;
   align-items: center;

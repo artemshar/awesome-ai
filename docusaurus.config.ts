@@ -1,6 +1,7 @@
 import {themes as prismThemes} from 'prism-react-renderer';
 import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
+import {ADD_TOOL_URL, CONTRIBUTING_URL} from './src/data/links';
 
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
@@ -84,6 +85,7 @@ const config: Config = {
       items: [
         {to: 'showcase', label: 'Showcase', position: 'left'},
         {to: '/blog', label: 'Blog', position: 'left'},
+        {href: ADD_TOOL_URL, label: '+ Add your tool', position: 'right'},
         {
           href: 'https://github.com/artemshar/awesome-ai',
           label: 'GitHub',
@@ -111,8 +113,12 @@ const config: Config = {
           title: 'Contribute',
           items: [
             {
-              label: 'Add your product',
-              href: 'https://github.com/artemshar/awesome-ai/blob/main/CONTRIBUTING.md',
+              label: 'Add your tool',
+              href: ADD_TOOL_URL,
+            },
+            {
+              label: 'Contributing guide',
+              href: CONTRIBUTING_URL,
             },
           ],
         },

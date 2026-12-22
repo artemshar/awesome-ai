@@ -12,29 +12,34 @@ import React, {
   type ReactElement,
   useId,
 } from 'react';
-import type {TagType} from '@site/src/data/types';
-import {useTags} from '../../_utils';
+import {useCategories, useTags} from '../../_utils';
 
 import styles from './styles.module.css';
 
-function useTagState(tag: string) {
+export type FilterParam = 'tags' | 'categories';
+
+function useFilterState(param: FilterParam, value: string) {
   const [tags, setTags] = useTags();
-  const isSelected = tags.includes(tag);
+  const [categories, setCategories] = useCategories();
+  const [list, setList] = param === 'tags' ? [tags, setTags] : [categories, setCategories];
+  const isSelected = list.includes(value);
   const toggle = useCallback(() => {
-    setTags((list) => {
-      return list.includes(tag)
-        ? list.filter((t) => t !== tag)
-        : [...list, tag];
+    setList((current) => {
+      return current.includes(value)
+        ? current.filter((item) => item !== value)
+        : [...current, value];
     });
-  }, [tag, setTags]);
+  }, [value, setList]);
 
   return [isSelected, toggle] as const;
 }
 
 interface Props extends ComponentProps<'input'> {
-  tag: TagType;
+  param: FilterParam;
+  value: string;
   label: string;
   description: string;
+  count?: number;
   icon: ReactElement<ComponentProps<'svg'>>;
 }
 
@@ -42,11 +47,13 @@ export default function ShowcaseTagSelect({
   icon,
   label,
   description,
-  tag,
+  count,
+  param,
+  value,
   ...rest
 }: Props): ReactNode {
   const id = useId();
-  const [isSelected, toggle] = useTagState(tag);
+  const [isSelected, toggle] = useFilterState(param, value);
   return (
     <>
       <input
@@ -64,6 +71,7 @@ export default function ShowcaseTagSelect({
       />
       <label htmlFor={id} className={styles.checkboxLabel} title={description}>
         {label}
+        {count !== undefined && <span className={styles.count}>{count}</span>}
         {icon}
       </label>
     </>
