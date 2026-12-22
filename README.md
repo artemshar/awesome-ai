@@ -199,7 +199,7 @@
 - [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) - MIT-licensed, local-first TypeScript CLI and MCP toolkit for coding agents to compose, edit, generate, and assemble videos from editable plan.json timelines [![GitHub](https://img.shields.io/github/stars/Orkas-AI/Orkas-VideoStudio?style=flat&logo=github&label=)](https://github.com/Orkas-AI/Orkas-VideoStudio)
 - [Peech](https://www.peech-ai.com) - Content marketing tools
 - [PhotoOmni](https://photoomni.com/en) - Passport and visa photo preparation with country-specific compliance checks and optional expert review
-- [Pixonara](https://pixonara.com) - Prompt gallery and browser tool for generating and adapting AI images and videos
+- [Pixonara](https://pixonara.com) - Free prompt gallery for GPT Image, Nano Banana, Midjourney, and Seedance, with credit-based AI image and video generation in the browser
 - [Rao Edits](https://raoedits.top/) - AI-powered image generation and photo editing platform for creating and transforming visual content
 - [revid.ai](https://www.revid.ai/) - Video templates
 - [Runway](https://runwayml.com/) - Generative AI video tools
@@ -229,17 +229,17 @@
 <summary>Content generation, project management, and workflow automation tools · <b>12 tools</b> · <a href="https://artemshar.github.io/awesome-ai/?categories=businessProductivity">filter on the website</a></summary>
 
 - [Autoposting](https://autoposting.ai) - AI social media manager that writes in your voice, clips long video, and schedules to five networks
-- [CareJobs](https://carejobs.now/tools) - Free AI writing tools for healthcare workers, including cover letters, resume bullets, interview practice, and offer emails
+- [CareJobs](https://carejobs.now/tools) - 30+ free AI career tools for healthcare workers and hiring managers, including cover letters, resume checks, interview practice, job scam checks, and offer comparison. No sign-up
 - [Fine](https://fine.dev/) - AI-powered development workflow
 - [GPTGeminiGrok.AI](https://trygrokai.asia/) - Browser workspace for GPT, Gemini, Grok, Claude, and AI image workflows
 - [Grit](https://app.grit.io) - GitHub-integrated maintenance automation
 - [Handy](https://handy.computer) - Open-source, offline speech-to-text desktop app that transcribes locally and pastes the text into any field [![GitHub](https://img.shields.io/github/stars/cjpais/handy?style=flat&logo=github&label=)](https://github.com/cjpais/handy)
-- [Pulse](https://pulsecorp.co) - AI-moderated market research platform that runs customer interviews and turns them into structured reports
+- [Pulse](https://pulsecorp.co) - AI-moderated market research platform that runs voice, video, and UX interviews with customers at scale and turns them into reports with themes and supporting quotes
 - [ReMynd](https://remyndai.com) 🆕 - macOS desktop app that gives your computer local photographic memory for you and your AI agents: captures focused windows and transcribes audio locally, with MCP access for Claude Code, Codex and other agents
 - [SocialEcho](https://www.socialecho.net/) - AI-assisted workspace for social media publishing, engagement, listening, and analytics across multiple networks
 - [Tale](https://tale.dev) - Self-hosted team workspace for assigning tasks to AI agents, sharing project context, and reviewing their deliverables [![GitHub](https://img.shields.io/github/stars/tale-project/tale?style=flat&logo=github&label=)](https://github.com/tale-project/tale)
 - [Unblocked](https://getunblocked.com/) - Knowledge management and collaboration
-- [Xiaolan Assistant](https://www.bluedoai.com/tools/) - Windows desktop assistant for multi-step tasks across files, scripts, and apps, with optional hosted or local models
+- [Xiaolan Assistant (BlueDoAI)](https://www.bluedoai.com/tools/) - Free Windows desktop assistant for multi-step tasks across files, scripts, and apps. Works with BlueDoAI pay-as-you-go hosted models, your own API key, or a local model
 
 </details>
 
