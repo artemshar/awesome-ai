@@ -31,7 +31,7 @@ function HeadingNoResult() {
 function HeadingNewProjects() {
   return (
     <Heading as="h2">
-      <Translate id="showcase.newList.title">🆕 New this month</Translate>
+      <Translate id="showcase.newList.title">🌱 New this month</Translate>
     </Heading>
   );
 }
