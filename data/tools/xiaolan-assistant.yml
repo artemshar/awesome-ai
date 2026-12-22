@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../tool.schema.json
-title: Xiaolan Assistant
-description: Windows desktop assistant for multi-step tasks across files, scripts, and apps, with optional hosted or local models
+title: Xiaolan Assistant (BlueDoAI)
+description: Free Windows desktop assistant for multi-step tasks across files, scripts, and apps. Works with BlueDoAI pay-as-you-go hosted models, your own API key, or a local model
 website: https://www.bluedoai.com/tools/
 categories: [businessProductivity, aiAgentsWorkflows]
 tags: [proprietary]

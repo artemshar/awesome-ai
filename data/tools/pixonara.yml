@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../tool.schema.json
 title: Pixonara
-description: Prompt gallery and browser tool for generating and adapting AI images and videos
+description: Free prompt gallery for GPT Image, Nano Banana, Midjourney, and Seedance, with credit-based AI image and video generation in the browser
 website: https://pixonara.com
 categories: [mediaGeneration, contentGeneration]
 tags: [proprietary]

@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../tool.schema.json
 title: Pulse
-description: AI-moderated market research platform that runs customer interviews and turns them into structured reports
+description: AI-moderated market research platform that runs voice, video, and UX interviews with customers at scale and turns them into reports with themes and supporting quotes
 website: https://pulsecorp.co
 categories: [businessProductivity, researchEducation]
 tags: [proprietary]
