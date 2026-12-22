@@ -1,7 +1,8 @@
 # yaml-language-server: $schema=../tool.schema.json
 title: Wren AI
-description: SQL AI Agent
-website: https://getwren.ai/oss
+description: Open source GenBI agent that turns natural-language questions into SQL, charts and dashboards across 20+ data sources such as BigQuery, Snowflake and PostgreSQL
+website: https://www.getwren.ai/
+source: https://github.com/Canner/WrenAI
 categories: [appDevelopment]
 tags: [opensource]
 addedAt: 2025-08-10

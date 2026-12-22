@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../tool.schema.json
 title: Srcbook
-description: TypeScript app development
+description: Local TypeScript notebook with AI features for exploring and iterating on ideas. No longer under active development
 website: https://github.com/srcbookdev/srcbook
 source: https://github.com/srcbookdev/srcbook
 categories: [appDevelopment]

@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../tool.schema.json
 title: SQLAI.ai
-description: SQL query generation and optimization
+description: Schema-aware AI tools that generate, optimize, validate and explain SQL queries
 website: https://www.sqlai.ai/
 categories: [appDevelopment]
 tags: [proprietary]

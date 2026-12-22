@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../tool.schema.json
 title: Pico
-description: End-to-end micro app generator
+description: Text-to-app platform that builds small GPT-powered web apps from a description and deploys them to a shareable URL or custom domain
 website: https://picoapps.xyz
 categories: [appDevelopment]
 tags: [proprietary]

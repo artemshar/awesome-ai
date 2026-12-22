@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../tool.schema.json
-title: Galileo AI
-description: Text-to-UI platform
-website: https://www.usegalileo.ai/
+title: Stitch (formerly Galileo AI)
+description: Google tool that generates UI designs and frontend code for mobile and web apps from text prompts or images
+website: https://stitch.google.com/
 categories: [appDevelopment]
 tags: [proprietary]
 addedAt: 2025-08-10

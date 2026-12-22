@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../tool.schema.json
 title: ScrollHub
-description: Website generator
+description: Self-hosted server for publishing websites, articles, blogs and books, with built-in Git versioning, live preview editing and custom domains
 website: https://github.com/breck7/ScrollHub
 source: https://github.com/breck7/ScrollHub
 categories: [appDevelopment]

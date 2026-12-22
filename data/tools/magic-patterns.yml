@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../tool.schema.json
 title: Magic Patterns
-description: UI prototyping platform
+description: AI design workspace for prototyping product UIs, comparing ideas side by side and building with your codebase or design system
 website: https://www.magicpatterns.com/
 categories: [appDevelopment]
 tags: [proprietary]

@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../tool.schema.json
-title: Co.dev
-description: Full-stack application development platform
+title: Codev
+description: App builder for AI agents. Copy a prompt into the coding agent you already use, describe the app, and build and publish it with Codev
 website: https://www.co.dev/
 categories: [appDevelopment]
 tags: [proprietary]

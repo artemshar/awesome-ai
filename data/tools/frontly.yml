@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../tool.schema.json
-title: Frontly
-description: Image to HTML/CSS converter
+title: Fronty
+description: AI website builder that creates, hosts and runs a website from a description of your business or an uploaded design
 website: https://fronty.com/
 categories: [appDevelopment]
 tags: [proprietary]

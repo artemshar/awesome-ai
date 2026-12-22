@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../tool.schema.json
 title: SoftGen
-description: Web app generation platform
+description: AI web app builder that creates full-stack web apps from a description of your idea, without coding
 website: https://softgen.ai/
 categories: [appDevelopment]
 tags: [proprietary]

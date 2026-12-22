@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../tool.schema.json
 title: Marblism
-description: SaaS boilerplate generator
-website: https://marblism.com
-categories: [appDevelopment]
+description: Team of AI employees for small businesses that handle email, calendar, social media, SEO, websites, lead generation and phone calls
+website: https://www.marblism.com/
+categories: [businessProductivity, aiAgentsWorkflows]
 tags: [proprietary]
 addedAt: 2025-08-10

@@ -1,7 +1,8 @@
 # yaml-language-server: $schema=../tool.schema.json
 title: Make Real
-description: HTML/JS app generator
+description: tldraw demo that turns a UI sketch drawn on the canvas into a working HTML app with AI. The repository is archived
 website: https://makereal.tldraw.com/
+source: https://github.com/tldraw/make-real
 categories: [appDevelopment]
-tags: [proprietary]
+tags: [opensource]
 addedAt: 2025-08-10

@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../tool.schema.json
 title: Glowbom
-description: Multi-platform app generator
+description: Turns rough sketches and designs into working apps and games, with code export for web, iOS, Android, Godot and custom stacks
 website: https://glowbom.com/
 categories: [appDevelopment]
 tags: [proprietary]

@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../tool.schema.json
 title: Lovable
-description: Full-stack app development platform
+description: AI app and website builder that creates full-stack software from chat, with hosting, backend, payments and integrations included
 website: https://lovable.dev/
 categories: [appDevelopment]
 tags: [proprietary]

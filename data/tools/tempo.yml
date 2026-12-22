@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../tool.schema.json
 title: Tempo
-description: React interface editor
-website: https://www.tempolabs.ai/
+description: Visual design canvas that edits production code directly in React, Vue, Svelte and Astro projects
+website: https://www.tempo.new/
 categories: [appDevelopment]
 tags: [proprietary]
 addedAt: 2025-08-10

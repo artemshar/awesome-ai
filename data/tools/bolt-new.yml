@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../tool.schema.json
 title: Bolt.new
-description: AI-powered web development agent
+description: Browser-based AI builder by StackBlitz that creates and deploys websites, web apps and prototypes from text prompts
 website: https://bolt.new
 categories: [appDevelopment]
 tags: [proprietary]

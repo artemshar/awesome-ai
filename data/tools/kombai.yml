@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../tool.schema.json
 title: Kombai
-description: Figma to code converter
+description: AI design engineer that designs websites and product UIs, then turns them into production-ready frontend code
 website: https://kombai.com/
 categories: [appDevelopment]
 tags: [proprietary]

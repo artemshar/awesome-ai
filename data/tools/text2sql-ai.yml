@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../tool.schema.json
 title: TEXT2SQL.AI
-description: AI-powered SQL query builder
+description: AI query generator that turns natural-language questions into SQL for MySQL, PostgreSQL, Oracle and other databases
 website: https://www.text2sql.ai/
 categories: [appDevelopment]
 tags: [proprietary]

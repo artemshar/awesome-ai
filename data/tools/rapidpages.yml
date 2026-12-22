@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../tool.schema.json
 title: Rapidpages
-description: Open source UI generator
+description: Open source tool that generates React and Tailwind components from text prompts
 website: https://github.com/rapidpages/rapidpages
 source: https://github.com/rapidpages/rapidpages
 categories: [appDevelopment]

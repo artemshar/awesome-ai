@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../tool.schema.json
 title: Bolt.diy
-description: Open source app generator
+description: Open source version of Bolt.new for prompting, running, editing and deploying full-stack web apps with any LLM provider
 website: https://github.com/stackblitz-labs/bolt.diy
 source: https://github.com/stackblitz-labs/bolt.diy
 categories: [appDevelopment]

@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../tool.schema.json
 title: Polymet
-description: Product design platform
+description: AI product designer that builds working apps in your team's design system on a shared canvas, with Figma and GitHub import and an MCP server for coding agents
 website: https://polymet.ai
 categories: [appDevelopment]
-tags: [proprietary]
+tags: [proprietary, mcp]
 addedAt: 2025-08-10
