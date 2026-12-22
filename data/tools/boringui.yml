@@ -1,7 +1,0 @@
-# yaml-language-server: $schema=../tool.schema.json
-title: BoringUi
-description: JSON to UI generator
-website: https://www.boringui.xyz/
-categories: [appDevelopment]
-tags: [proprietary]
-addedAt: 2025-08-10

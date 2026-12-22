@@ -1,7 +1,0 @@
-# yaml-language-server: $schema=../tool.schema.json
-title: Literally anything
-description: HTML/JS app generator
-website: https://literallyanything.io
-categories: [appDevelopment]
-tags: [proprietary]
-addedAt: 2025-08-10
