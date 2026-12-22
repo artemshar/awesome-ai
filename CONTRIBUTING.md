@@ -2,106 +2,124 @@
 
 Thanks for helping grow this curated list of AI tools, platforms, and resources. Humans and coding agents are both welcome.
 
-## Easiest way: submit an issue
+Every tool is one small YAML file in [`data/tools`](data/tools). `README.md` and the website are generated from these files automatically after merge, so **never edit `README.md` by hand**.
 
-Use the **[Submit a tool](https://github.com/artemshar/awesome-ai/issues/new?template=submit-tool.yml)** form.
+## Fastest way: add a file in the browser
 
-Fill in name, website, short description, and categories. Maintainers will add the entry to the source list and regenerate the README.
+1. Press **[+ Add your tool](https://github.com/artemshar/awesome-ai/new/main/data/tools?filename=your-tool-name.yml&value=%23%20yaml-language-server%3A%20%24schema%3D..%2Ftool.schema.json%0Atitle%3A%20Your%20Tool%0Adescription%3A%20One%20or%20two%20plain%20sentences%20about%20what%20the%20tool%20does%0Awebsite%3A%20https%3A%2F%2Fexample.com%0Acategories%3A%20%5BdevelopmentEnvironment%5D%0Atags%3A%20%5Bproprietary%5D%0A)**. GitHub opens a prefilled file. If you can't push to this repo, GitHub forks it for you.
+2. Rename `your-tool-name.yml` to your tool's name (lowercase letters, digits and dashes, for example `my-tool.yml`).
+3. Fill in the fields (see the format below) and press **Commit changes...** and then **Propose changes**.
+4. Open the pull request. The **Validate tools** check explains any problem right in the PR.
 
-## Pull requests
+No clone, no `npm install`, no README regeneration.
 
-If you prefer a PR (or you're an agent shipping a ready change), edit the **source file**, not only the README.
+## Prefer a form?
 
-> **Important:** `README.md` is **generated**. Edits to README alone will be overwritten. Always update `src/data/awesome-ai-list.ts`.
+Use the **[Submit a tool](https://github.com/artemshar/awesome-ai/issues/new?template=submit-tool.yml)** issue form. A maintainer will turn it into a file.
 
-### 1. Add the entry
+## File format
 
-Append an object to the `AwesomeAI` array in [`src/data/awesome-ai-list.ts`](src/data/awesome-ai-list.ts):
+`data/tools/my-tool.yml`:
+
+```yaml
+# yaml-language-server: $schema=../tool.schema.json
+title: My Tool
+description: One or two plain sentences about what the tool does
+website: https://my-tool.dev
+source: https://github.com/me/my-tool   # only if the code is public
+categories: [developmentEnvironment, codeGeneration]
+tags: [opensource, mcp]
+```
 
 | Field | Required | Notes |
-|-------|----------|--------|
-| `title` | yes | Display name |
-| `description` | yes | 1–2 clear sentences |
+|-------|----------|-------|
+| `title` | yes | Display name, up to 60 characters |
+| `description` | yes | 1–2 factual sentences, 10–300 characters, no marketing hype |
 | `website` | yes | Official URL |
-| `tags` | yes | From `TagType` (see below) |
-| `preview` | no | Image URL, or `null` for auto screenshot |
-| `source` | no | Repo URL if open source, otherwise `null` |
+| `categories` | yes | 1–3 categories. **The first one is the main category**: it decides the README section |
+| `tags` | yes | Exactly one of `opensource` / `proprietary`, plus `mcp` if the tool ships an MCP server |
+| `source` | no | Repository URL for open source tools. Shown as a GitHub icon on the site and a stars badge in the README |
+| `preview` | no | Preview image URL. Omit it to use an automatic screenshot of the website |
+| `addedAt` | no | **Don't set it.** It is filled in automatically after merge and powers the "New this month" section |
 
-Example:
+The first line (`# yaml-language-server: ...`) turns on autocompletion and validation in VS Code with the [YAML extension](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-yaml).
 
-```typescript
-{
-  title: "Example AI Tool",
-  description: "A powerful AI tool that helps developers write better code",
-  website: "https://example-ai-tool.com",
-  preview: null,
-  source: "https://github.com/example/ai-tool",
-  tags: ["opensource", "developmentEnvironment", "codeGeneration"],
-}
-```
+### Categories
 
-### 2. Available tags
+What the tool is for. Pick 1–3, the most fitting one first.
 
-Use only tags from `TagType` in [`src/data/types.ts`](src/data/types.ts):
+| Key | Meaning |
+|-----|---------|
+| `foundationModels` | Core models and APIs |
+| `developmentEnvironment` | IDEs, code assistants, testing, documentation |
+| `appDevelopment` | Full-stack, UI/UX and backend generators |
+| `mediaGeneration` | Image, video and audio |
+| `businessProductivity` | Business and productivity |
+| `infrastructureOperations` | Model serving, deployment, security |
+| `researchEducation` | Research and learning |
+| `versionControl` | Git clients, PRs, code review |
+| `codeGeneration` | Code generators and CLI helpers |
+| `pluginsIntegrations` | Plugins and integrations |
+| `contentGeneration` | Text and content |
+| `projectManagement` | Tasks and project workflows |
+| `aiAgentsWorkflows` | Agents and automation |
 
-- `opensource` / `proprietary` — pick one
-- `foundationModels` — core models and APIs
-- `developmentEnvironment` — IDEs, assistants, testing, docs
-- `appDevelopment` — full-stack / UI / backend generators
-- `mediaGeneration` — image, video, audio
-- `businessProductivity` — business and productivity
-- `infrastructureOperations` — serving, deploy, security
-- `researchEducation` — research and learning
-- `versionControl` — git, PRs, code review
-- `codeGeneration` — generators and CLI helpers
-- `pluginsIntegrations` — plugins and integrations
-- `contentGeneration` — text and content tools
-- `projectManagement` — tasks and workflows
-- `aiAgentsWorkflows` — agents and automation
-- `favorite` — maintainer-only; do not add in submissions
+### Tags
 
-Aim for 2–4 tags per item.
+Properties that cut across categories.
 
-### 3. Regenerate the README
+| Key | Meaning |
+|-----|---------|
+| `opensource` | Source code is public (add `source`) |
+| `proprietary` | Closed source |
+| `mcp` | Ships a Model Context Protocol (MCP) server |
+| `favorite` | Maintainers only, don't add it in submissions |
 
-```bash
-npm run generate-md
-```
+## What the PR check validates
 
-This rewrites `README.md` from `awesome-ai-list.ts`. Include both files in your PR.
-
-### 4. Open the PR
-
-```bash
-git add src/data/awesome-ai-list.ts README.md
-git commit -m "Add [Tool Name] to Awesome AI list"
-```
-
-Use a clear title like `Add [Tool Name] to Awesome AI list`.
+- the file name and the YAML syntax
+- required fields, URL format, description length
+- categories and tags come from the lists above, with exactly one of `opensource` / `proprietary`
+- no duplicates: the same title or website already in the list
+- no `favorite` tag in new submissions
+- website and source URLs respond (a warning only, some sites block bots)
 
 ## Guidelines
 
-- Skip duplicates — search the list first
-- Prefer accurate, up-to-date links
-- Keep descriptions short and factual (avoid marketing hype)
-- Choose tags that help discovery
+- Search the list first, skip duplicates.
+- Link to the official website, not a landing page with tracking parameters.
+- Keep descriptions short and factual: what it does and for whom.
+- One tool per pull request.
 
 ## Local development
+
+Requires Node.js 22.18 or newer: the scripts import TypeScript files natively.
 
 ```bash
 git clone https://github.com/artemshar/awesome-ai.git
 cd awesome-ai
 npm install
-npm start          # site preview
-npm run generate-md
+npm run validate          # check data/tools
+npm start                 # site preview, compiles data/tools first
+npm run generate-readme   # preview the README locally, don't commit it
 ```
+
+How it fits together:
+
+- `data/tools/*.yml` holds the list itself, one file per tool.
+- `data/tool.schema.json` is the JSON Schema used for editor autocompletion.
+- `src/data/taxonomy.ts` defines categories and tags (labels, descriptions, colors).
+- `scripts/build-data.mjs` compiles the YAML into `src/data/generated/tools.json` for the site. It runs automatically before `start`, `build` and `deploy`.
+- `scripts/generate-readme.mjs` builds `README.md`.
+- `.github/workflows/validate.yml` validates pull requests.
+- `.github/workflows/update.yml` runs after merge to `main` and daily. It stamps `addedAt`, regenerates the README and deploys the site.
 
 ## Need help?
 
-- **[Submit a tool](https://github.com/artemshar/awesome-ai/issues/new?template=submit-tool.yml)** — suggest a listing
-- **Issues** — bugs and site improvements
-- **Pull requests** — ready-made list updates welcome
+- **[Submit a tool](https://github.com/artemshar/awesome-ai/issues/new?template=submit-tool.yml)**: suggest a listing
+- **Issues**: bugs and site improvements
+- **Pull requests**: ready-made list updates are welcome
 
-Thanks for contributing — may your robots stay friendly.
+Thanks for contributing, and may your robots stay friendly.
 
 *You don't need to be afraid of animals, you just need to be able to get along with them.*
