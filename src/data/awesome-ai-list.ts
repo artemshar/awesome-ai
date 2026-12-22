@@ -1880,6 +1880,14 @@ const AwesomeAI: AwesomeAI[] = [
     source: null,
     tags: ["proprietary", "mediaGeneration", "pluginsIntegrations"],
   },
+  {
+    title: "BulkPublish",
+    description: "Social media scheduling and publishing platform with a hosted MCP server that lets AI assistants such as Claude, ChatGPT and Cursor draft, schedule, publish and analyze posts across 15 social platforms",
+    preview: null,
+    website: "https://www.bulkpublish.com",
+    source: null,
+    tags: ["proprietary", "businessProductivity", "contentGeneration", "aiAgentsWorkflows"],
+  },
 ];
 
 function sortAwesomeAI() {
