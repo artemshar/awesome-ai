@@ -39,7 +39,6 @@ tags: [opensource, mcp]
 | `categories` | yes | 1–3 categories. **The first one is the main category**: it decides the README section |
 | `tags` | yes | Exactly one of `opensource` / `proprietary`, plus `mcp` if the tool ships an MCP server |
 | `source` | no | Repository URL for open source tools. Shown as a GitHub icon on the site and a stars badge in the README |
-| `preview` | no | Preview image URL. Omit it to use an automatic screenshot of the website |
 | `addedAt` | no | **Don't set it.** It is filled in automatically after merge and powers the "New this month" section |
 
 The first line (`# yaml-language-server: ...`) turns on autocompletion and validation in VS Code with the [YAML extension](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-yaml).

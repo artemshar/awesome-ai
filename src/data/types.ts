@@ -19,7 +19,6 @@ export type AwesomeAI = {
   slug: string;
   title: string;
   description: string;
-  preview: string | null; // null = use our serverless screenshot service
   website: string;
   source: string | null;
   // The first category is the main one: it defines the README section.

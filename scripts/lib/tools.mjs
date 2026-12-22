@@ -12,7 +12,7 @@ export const GENERATED_JSON = path.join(ROOT, 'src', 'data', 'generated', 'tools
 
 export {Categories, CategoryList, Tags, TagList};
 
-const ALLOWED_KEYS = ['title', 'description', 'website', 'source', 'categories', 'tags', 'preview', 'addedAt'];
+const ALLOWED_KEYS = ['title', 'description', 'website', 'source', 'categories', 'tags', 'addedAt'];
 const FILENAME_RE = /^[a-z0-9]+(-[a-z0-9]+)*\.yml$/;
 const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
 const LICENSE_TAGS = ['opensource', 'proprietary'];
@@ -106,7 +106,7 @@ export function validateTool(file, data) {
     }
   }
 
-  const {title, description, website, source, categories, tags, preview} = data;
+  const {title, description, website, source, categories, tags} = data;
   const addedAt = toDateString(data.addedAt);
 
   if (typeof title !== 'string' || title.trim() === '') {
@@ -134,10 +134,6 @@ export function validateTool(file, data) {
   if (source !== undefined && source !== null && !isHttpUrl(source)) {
     errors.push('"source" must be a valid http(s) URL or be omitted');
   }
-  if (preview !== undefined && preview !== null && !isHttpUrl(preview)) {
-    errors.push('"preview" must be a valid http(s) URL or be omitted');
-  }
-
   if (!Array.isArray(categories) || categories.length === 0) {
     errors.push(`"categories" must be a non-empty list, e.g. [developmentEnvironment]. Allowed: ${CategoryList.join(', ')}`);
   } else {
@@ -178,7 +174,6 @@ function normalizeTool(file, data) {
     slug: path.basename(file).replace(/\.ya?ml$/, ''),
     title: data.title.trim(),
     description: data.description.trim(),
-    preview: data.preview ?? null,
     website: data.website,
     source: data.source ?? null,
     categories: data.categories,

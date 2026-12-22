@@ -61,11 +61,6 @@
         "enum": ["favorite", "opensource", "proprietary", "mcp"]
       }
     },
-    "preview": {
-      "type": ["string", "null"],
-      "description": "Preview image URL. Omit to use an automatic screenshot of the website",
-      "pattern": "^https?://"
-    },
     "addedAt": {
       "type": "string",
       "description": "Date the tool was added (YYYY-MM-DD). Filled in automatically after merge, do not set it yourself",

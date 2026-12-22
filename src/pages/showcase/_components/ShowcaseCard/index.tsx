@@ -67,16 +67,6 @@ function ShowcaseCardLabels({awesomeAI}: {awesomeAI: AwesomeAI}) {
   );
 }
 
-function getCardImage(awesomeAI: AwesomeAI): string {
-  return (
-    awesomeAI.preview ??
-    // TODO make it configurable
-    `https://slorber-api-screenshot.netlify.app/${encodeURIComponent(
-      awesomeAI.website,
-    )}/showcase`
-  );
-}
-
 function IconLink({href, label, children}: {href: string; label: string; children: React.ReactNode}) {
   return (
     <Link href={href} className={styles.iconLink} title={label} aria-label={label}>
@@ -86,13 +76,9 @@ function IconLink({href, label, children}: {href: string; label: string; childre
 }
 
 function ShowcaseCard({awesomeAI}: {awesomeAI: AwesomeAI}) {
-  const image = getCardImage(awesomeAI);
   const isGitHubSource = awesomeAI.source?.includes('github.com') ?? false;
   return (
     <li key={awesomeAI.slug} className="card shadow--md">
-      <div className={clsx('card__image', styles.showcaseCardImage)}>
-        <img src={image} alt={awesomeAI.title} loading="lazy" />
-      </div>
       <div className="card__body">
         <div className={clsx(styles.showcaseCardHeader)}>
           <Heading as="h4" className={styles.showcaseCardTitle}>
