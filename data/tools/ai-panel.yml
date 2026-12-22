@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: ai-panel
+description: MIT-licensed, self-hosted AI API gateway and token relay with OpenAI and Anthropic compatibility, upstream key-pool failover, rate limits, and prepaid usage billing.
+website: https://ai.dtok.io
+source: https://github.com/ai-dashboad/ai-panel
+categories: [infrastructureOperations]
+tags: [opensource]
