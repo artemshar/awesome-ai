@@ -4,26 +4,26 @@
 
 > A curated list of AI tools, platforms, and resources for developers, creators, and businesses.
 
-**220 tools** in **12 categories**. Search and filter them on the **[website](https://artemshar.github.io/awesome-ai/)**.
+**230 tools** in **12 categories**. Search and filter them on the **[website](https://artemshar.github.io/awesome-ai/)**.
 
 [![Add your tool](https://img.shields.io/badge/%2B_Add_your_tool-2ea44f?style=for-the-badge)](https://github.com/artemshar/awesome-ai/new/main/data/tools?filename=your-tool-name.yml&value=%23%20yaml-language-server%3A%20%24schema%3D..%2Ftool.schema.json%0A%23%201.%20Rename%20the%20file%20above%20to%20%3Cyour-tool-name%3E.yml%3A%20lowercase%20letters%2C%20digits%20and%20dashes%0A%23%202.%20Fill%20in%20the%20fields%2C%20then%20press%20%22Commit%20changes...%22%20and%20%22Propose%20changes%22%0A%23%20Guide%3A%20https%3A%2F%2Fgithub.com%2Fartemshar%2Fawesome-ai%2Fblob%2Fmain%2FCONTRIBUTING.md%0Atitle%3A%20Your%20Tool%0Adescription%3A%20One%20or%20two%20plain%20sentences%20about%20what%20the%20tool%20does%0Awebsite%3A%20https%3A%2F%2Fexample.com%0A%23%20source%3A%20https%3A%2F%2Fgithub.com%2Fyou%2Fyour-tool%20%20%23%20uncomment%20if%20the%20code%20is%20public%0Acategories%3A%20%5BdevelopmentEnvironment%5D%20%20%23%201-3%20categories%2C%20the%20first%20one%20is%20the%20main%0Atags%3A%20%5Bproprietary%5D%20%20%23%20opensource%20or%20proprietary%2C%20plus%20mcp%20if%20it%20ships%20an%20MCP%20server%0A)
 [![Browse the website](https://img.shields.io/badge/Browse_the_website-1f6feb?style=for-the-badge)](https://artemshar.github.io/awesome-ai/)
 
 ## Contents
 
-- [🆕 New this month](#-new-this-month) (10)
+- [🆕 New this month](#-new-this-month) (20)
 - [Foundation Models](#foundation-models) (14)
 - [Development Environment](#development-environment) (50)
-- [Application Development](#application-development) (33)
-- [Media Generation](#media-generation) (44)
-- [Business & Productivity](#business--productivity) (12)
+- [Application Development](#application-development) (34)
+- [Media Generation](#media-generation) (47)
+- [Business & Productivity](#business--productivity) (15)
 - [Infrastructure & Operations](#infrastructure--operations) (5)
-- [Research & Education](#research--education) (9)
+- [Research & Education](#research--education) (10)
 - [Version Control](#version-control) (20)
 - [Code Generation](#code-generation) (10)
-- [Plugins & Integrations](#plugins--integrations) (16)
+- [Plugins & Integrations](#plugins--integrations) (17)
 - [Content Generation](#content-generation) (1)
-- [AI Agents & Workflows](#ai-agents--workflows) (6)
+- [AI Agents & Workflows](#ai-agents--workflows) (7)
 - [Tags](#tags)
 - [Contributing](#contributing)
 
@@ -31,7 +31,17 @@
 
 ## 🆕 New this month
 
+- [Adun](https://adun.dev) - AI tutor that builds a learning plan around your goal and level, checks your reasoning, then gives you a new problem to solve without hints. Runs on your own AI model or account · *Research & Education*
+- [Agent Barn](https://agentbarn.dev) - Self-hosted control plane for AI agents on Kubernetes. Teams talk to agents in Slack, Teams, Telegram, or email, agents work across Jira, GitHub, and Confluence, and every tool call and cost is recorded · *AI Agents & Workflows* [![GitHub](https://img.shields.io/github/stars/aai-labs/agent-barn?style=flat&logo=github&label=)](https://github.com/aai-labs/agent-barn)
+- [Alter Ego](https://cloudalterego.cafeboon.com) - MCP server that gives ChatGPT, Claude, Gemini, and other AI chats shared rules, a profile, and work history stored as plain files in your own cloud storage · *Business & Productivity*
+- [ArtiGram](https://artigram.cafeboon.com) - Free gallery of interactive HTML artifacts made with AI assistants, such as small apps, games, and data visualisations, with a remote MCP server for publishing · *Application Development*
 - [Better Agents](https://github.com/langwatch/better-agents) - CLI tool and a set of standards for agent building · *Development Environment* [![GitHub](https://img.shields.io/github/stars/langwatch/better-agents?style=flat&logo=github&label=)](https://github.com/langwatch/better-agents)
+- [ChatSequel](https://chromewebstore.google.com/detail/cdkihfdcmchokmfbpeglffiiknmmjdcj) - Free Chrome extension that automatically continues ChatGPT replies after a set delay, with per-tab controls and a handoff summary for moving long chats to a new one · *Plugins & Integrations*
+- [Enterprise Ego](https://enterpriseego.cafeboon.com) - Keeps company AI conversations from Claude, ChatGPT, and Microsoft 365 Copilot in the company's own storage, so the whole team's AI can reuse that knowledge · *Business & Productivity*
+- [Imagera](https://imagera.ai) - AI studio to create and edit images, video, voice, and music with many models side by side, with Character IDs that keep faces and products consistent across shots · *Media Generation*
+- [Reletter](https://aiedittextinimage.com) - Replaces existing text in screenshots, menus, and product photos in the browser, with an AI redraw mode for textured or styled lettering · *Media Generation*
+- [TinyMusic](https://tinymusic.ai) - AI song generator that turns a text prompt or lyrics into a full track with vocals or an instrumental, with chat-based edits and watermark-free MP3/WAV export · *Media Generation*
+- [TrueDraft CAD](https://www.truedraftcad.com) - Browser-based 2D and multi-story 3D floor plan CAD that traces sketches, photos, or PDF plans into editable walls with AI and exports scaled PDF, DXF, OBJ, and STL files · *Business & Productivity* [![GitHub](https://img.shields.io/github/stars/truedraftcad/truedraft-cad?style=flat&logo=github&label=)](https://github.com/truedraftcad/truedraft-cad)
 - [Hang a Masterpiece](https://hangamasterpiece.com/your-room) - AI wall-art assistant that reads a photo of your room and suggests public-domain paintings, sizes, frames and gallery-wall layouts to scale, then prints them framed to order · *Media Generation*
 - [Health Vietnam](https://healthvietnam.com/en/tools) - Open 15-language health reference directory with 5 installable SKILL.md agent skills, zero-auth Remote MCP server (https://healthvietnam.com/mcp), and 16 core (41 total) browser-private clinical calculators (CC BY 4.0, non-diagnostic) · *Research & Education* [![GitHub](https://img.shields.io/github/stars/healthvietnam/healthvietnam.com?style=flat&logo=github&label=)](https://github.com/healthvietnam/healthvietnam.com)
 - [Kite](https://kite.new/) - Design tool your AI agents and your team share. Claude, ChatGPT, Cursor or Codex connect through a hosted MCP server and draw editable layers in the same file your team edits live. · *Application Development*
@@ -129,8 +139,9 @@
 ## Application Development
 
 <details open>
-<summary>Full-stack generators, UI/UX tools, and backend development platforms · <b>33 tools</b> · <a href="https://artemshar.github.io/awesome-ai/?categories=appDevelopment">filter on the website</a></summary>
+<summary>Full-stack generators, UI/UX tools, and backend development platforms · <b>34 tools</b> · <a href="https://artemshar.github.io/awesome-ai/?categories=appDevelopment">filter on the website</a></summary>
 
+- [ArtiGram](https://artigram.cafeboon.com) 🆕 - Free gallery of interactive HTML artifacts made with AI assistants, such as small apps, games, and data visualisations, with a remote MCP server for publishing
 - [Bolt.diy](https://github.com/stackblitz-labs/bolt.diy) - Open source app generator [![GitHub](https://img.shields.io/github/stars/stackblitz-labs/bolt.diy?style=flat&logo=github&label=)](https://github.com/stackblitz-labs/bolt.diy)
 - [Bolt.new](https://bolt.new) - AI-powered web development agent
 - [BoringUi](https://www.boringui.xyz/) - JSON to UI generator
@@ -172,7 +183,7 @@
 ## Media Generation
 
 <details open>
-<summary>AI-powered image, video, and audio generation and editing tools · <b>44 tools</b> · <a href="https://artemshar.github.io/awesome-ai/?categories=mediaGeneration">filter on the website</a></summary>
+<summary>AI-powered image, video, and audio generation and editing tools · <b>47 tools</b> · <a href="https://artemshar.github.io/awesome-ai/?categories=mediaGeneration">filter on the website</a></summary>
 
 - [AIImageChanger.app](https://aiimagechanger.app/) - Browser-based AI image editor for prompt-driven changes to uploaded photos
 - [AIVA](https://www.aiva.ai/) - AI music composition
@@ -185,6 +196,7 @@
 - [Hang a Masterpiece](https://hangamasterpiece.com/your-room) 🆕 - AI wall-art assistant that reads a photo of your room and suggests public-domain paintings, sizes, frames and gallery-wall layouts to scale, then prints them framed to order
 - [Hydra II](https://rightsify.com/hydra/) - Commercial music generator
 - [Imagen](https://imagen.research.google/) - Google's image generation model
+- [Imagera](https://imagera.ai) 🆕 - AI studio to create and edit images, video, voice, and music with many models side by side, with Character IDs that keep faces and products consistent across shots
 - [invideo AI](https://invideo.io/) - Social media video creation
 - [Landr](https://www.landr.com/) - Music creation and distribution
 - [Lensa by Prisma AI](https://prisma-ai.com/lensa) - AI photo editing
@@ -201,6 +213,7 @@
 - [PhotoOmni](https://photoomni.com/en) - Passport and visa photo preparation with country-specific compliance checks and optional expert review
 - [Pixonara](https://pixonara.com) - Free prompt gallery for GPT Image, Nano Banana, Midjourney, and Seedance, with credit-based AI image and video generation in the browser
 - [Rao Edits](https://raoedits.top/) - AI-powered image generation and photo editing platform for creating and transforming visual content
+- [Reletter](https://aiedittextinimage.com) 🆕 - Replaces existing text in screenshots, menus, and product photos in the browser, with an AI redraw mode for textured or styled lettering
 - [revid.ai](https://www.revid.ai/) - Video templates
 - [Runway](https://runwayml.com/) - Generative AI video tools
 - [shortshort](https://www.shortshort.io) - Turn one long video into vertical 9:16 shorts with word-by-word captions
@@ -211,6 +224,7 @@
 - [Stable Diffusion](https://github.com/CompVis/stable-diffusion) - Open source image generation [![GitHub](https://img.shields.io/github/stars/CompVis/stable-diffusion?style=flat&logo=github&label=)](https://github.com/CompVis/stable-diffusion)
 - [Suno](https://suno.com/) - Prompt-based music creation
 - [Synthesia](https://www.synthesia.io/) - AI video generation with avatars
+- [TinyMusic](https://tinymusic.ai) 🆕 - AI song generator that turns a text prompt or lyrics into a full track with vocals or an instrumental, with chat-based edits and watermark-free MP3/WAV export
 - [Uido](https://www.udio.com/) - Music creation tool
 - [Veo](https://deepmind.google/models/veo/) - Google's video generation model
 - [videos.social](https://videos.social/?utm_source=artemshar-awesome-ai&utm_medium=directory&utm_campaign=listing-wave-d) - Turn blogs, PDFs, and prompts into editable faceless videos
@@ -226,10 +240,12 @@
 ## Business & Productivity
 
 <details open>
-<summary>Content generation, project management, and workflow automation tools · <b>12 tools</b> · <a href="https://artemshar.github.io/awesome-ai/?categories=businessProductivity">filter on the website</a></summary>
+<summary>Content generation, project management, and workflow automation tools · <b>15 tools</b> · <a href="https://artemshar.github.io/awesome-ai/?categories=businessProductivity">filter on the website</a></summary>
 
+- [Alter Ego](https://cloudalterego.cafeboon.com) 🆕 - MCP server that gives ChatGPT, Claude, Gemini, and other AI chats shared rules, a profile, and work history stored as plain files in your own cloud storage
 - [Autoposting](https://autoposting.ai) - AI social media manager that writes in your voice, clips long video, and schedules to five networks
 - [CareJobs](https://carejobs.now/tools) - 30+ free AI career tools for healthcare workers and hiring managers, including cover letters, resume checks, interview practice, job scam checks, and offer comparison. No sign-up
+- [Enterprise Ego](https://enterpriseego.cafeboon.com) 🆕 - Keeps company AI conversations from Claude, ChatGPT, and Microsoft 365 Copilot in the company's own storage, so the whole team's AI can reuse that knowledge
 - [Fine](https://fine.dev/) - AI-powered development workflow
 - [GPTGeminiGrok.AI](https://trygrokai.asia/) - Browser workspace for GPT, Gemini, Grok, Claude, and AI image workflows
 - [Grit](https://app.grit.io) - GitHub-integrated maintenance automation
@@ -238,6 +254,7 @@
 - [ReMynd](https://remyndai.com) 🆕 - macOS desktop app that gives your computer local photographic memory for you and your AI agents: captures focused windows and transcribes audio locally, with MCP access for Claude Code, Codex and other agents
 - [SocialEcho](https://www.socialecho.net/) - AI-assisted workspace for social media publishing, engagement, listening, and analytics across multiple networks
 - [Tale](https://tale.dev) - Self-hosted team workspace for assigning tasks to AI agents, sharing project context, and reviewing their deliverables [![GitHub](https://img.shields.io/github/stars/tale-project/tale?style=flat&logo=github&label=)](https://github.com/tale-project/tale)
+- [TrueDraft CAD](https://www.truedraftcad.com) 🆕 - Browser-based 2D and multi-story 3D floor plan CAD that traces sketches, photos, or PDF plans into editable walls with AI and exports scaled PDF, DXF, OBJ, and STL files [![GitHub](https://img.shields.io/github/stars/truedraftcad/truedraft-cad?style=flat&logo=github&label=)](https://github.com/truedraftcad/truedraft-cad)
 - [Unblocked](https://getunblocked.com/) - Knowledge management and collaboration
 - [Xiaolan Assistant (BlueDoAI)](https://www.bluedoai.com/tools/) - Free Windows desktop assistant for multi-step tasks across files, scripts, and apps. Works with BlueDoAI pay-as-you-go hosted models, your own API key, or a local model
 
@@ -263,8 +280,9 @@
 ## Research & Education
 
 <details open>
-<summary>Research tools, experimentation platforms, and educational resources · <b>9 tools</b> · <a href="https://artemshar.github.io/awesome-ai/?categories=researchEducation">filter on the website</a></summary>
+<summary>Research tools, experimentation platforms, and educational resources · <b>10 tools</b> · <a href="https://artemshar.github.io/awesome-ai/?categories=researchEducation">filter on the website</a></summary>
 
+- [Adun](https://adun.dev) 🆕 - AI tutor that builds a learning plan around your goal and level, checks your reasoning, then gives you a new problem to solve without hints. Runs on your own AI model or account
 - [Bloop](https://bloop.ai/) - Natural language repository search
 - [Buildt](https://www.buildt.ai/) - Code search and analysis
 - [DemoGPT](https://github.com/melih-unsal/DemoGPT) - Auto Gen-AI App Generator [![GitHub](https://img.shields.io/github/stars/melih-unsal/DemoGPT?style=flat&logo=github&label=)](https://github.com/melih-unsal/DemoGPT)
@@ -332,10 +350,11 @@
 ## Plugins & Integrations
 
 <details open>
-<summary>Development agents, plugins, and third-party integrations · <b>16 tools</b> · <a href="https://artemshar.github.io/awesome-ai/?categories=pluginsIntegrations">filter on the website</a></summary>
+<summary>Development agents, plugins, and third-party integrations · <b>17 tools</b> · <a href="https://artemshar.github.io/awesome-ai/?categories=pluginsIntegrations">filter on the website</a></summary>
 
 - [Aider](https://github.com/paul-gauthier/aider) - Repository modification [![GitHub](https://img.shields.io/github/stars/paul-gauthier/aider?style=flat&logo=github&label=)](https://github.com/paul-gauthier/aider)
 - [Blinky](https://github.com/seahyinghang8/blinky) - Debugging agent [![GitHub](https://img.shields.io/github/stars/seahyinghang8/blinky?style=flat&logo=github&label=)](https://github.com/seahyinghang8/blinky)
+- [ChatSequel](https://chromewebstore.google.com/detail/cdkihfdcmchokmfbpeglffiiknmmjdcj) 🆕 - Free Chrome extension that automatically continues ChatGPT replies after a set delay, with per-tab controls and a handoff summary for moving long chats to a new one
 - [ChatWithGit](https://gitsearch.sdan.io/) - GitHub search plugin
 - [Code ChatGPT Plugin](https://github.com/kesor/chatgpt-code-plugin) - Code context plugin [![GitHub](https://img.shields.io/github/stars/kesor/chatgpt-code-plugin?style=flat&logo=github&label=)](https://github.com/kesor/chatgpt-code-plugin)
 - [CodeFlash AI](https://www.codeflash.ai/) - Python optimization
@@ -369,8 +388,9 @@
 ## AI Agents & Workflows
 
 <details open>
-<summary>Tools for building AI agents and workflows · <b>6 tools</b> · <a href="https://artemshar.github.io/awesome-ai/?categories=aiAgentsWorkflows">filter on the website</a></summary>
+<summary>Tools for building AI agents and workflows · <b>7 tools</b> · <a href="https://artemshar.github.io/awesome-ai/?categories=aiAgentsWorkflows">filter on the website</a></summary>
 
+- [Agent Barn](https://agentbarn.dev) 🆕 - Self-hosted control plane for AI agents on Kubernetes. Teams talk to agents in Slack, Teams, Telegram, or email, agents work across Jira, GitHub, and Confluence, and every tool call and cost is recorded [![GitHub](https://img.shields.io/github/stars/aai-labs/agent-barn?style=flat&logo=github&label=)](https://github.com/aai-labs/agent-barn)
 - [Aident Loadout](https://aident.ai) - Hosted MCP server and CLI that gives coding agents app connections and skills, with credentials kept in a vault and actions written to an audit log
 - [Langflow](https://www.langflow.org/desktop/) - Open-source visual builder for designing and running AI agents and workflows, including a desktop app [![GitHub](https://img.shields.io/github/stars/langflow-ai/langflow?style=flat&logo=github&label=)](https://github.com/langflow-ai/langflow)
 - [n8n](https://n8n.io/) - AI workflow automation to implement multi-step AI agents and integrate apps [![GitHub](https://img.shields.io/github/stars/n8n-io/n8n?style=flat&logo=github&label=)](https://github.com/n8n-io/n8n)
@@ -387,9 +407,9 @@
 Tags cut across categories. Open them on the website to combine with categories and search.
 
 - [Our Favorite](https://artemshar.github.io/awesome-ai/?tags=favorite) (5) - Our favorite AI tools that you must absolutely check out! (maintainers only)
-- [Open Source](https://artemshar.github.io/awesome-ai/?tags=opensource) (63) - Source code is publicly available (partially or completely)
-- [Proprietary](https://artemshar.github.io/awesome-ai/?tags=proprietary) (157) - Owned by a specific entity, source code is not publicly available
-- [MCP](https://artemshar.github.io/awesome-ai/?tags=mcp) (9) - Ships a Model Context Protocol (MCP) server, so AI agents can use it directly
+- [Open Source](https://artemshar.github.io/awesome-ai/?tags=opensource) (65) - Source code is publicly available (partially or completely)
+- [Proprietary](https://artemshar.github.io/awesome-ai/?tags=proprietary) (165) - Owned by a specific entity, source code is not publicly available
+- [MCP](https://artemshar.github.io/awesome-ai/?tags=mcp) (12) - Ships a Model Context Protocol (MCP) server, so AI agents can use it directly
 
 ## Contributing
 
