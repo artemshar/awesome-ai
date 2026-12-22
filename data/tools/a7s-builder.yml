@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: A7s Builder
+description: MIT-licensed, agent-native full-stack AI product starter for TanStack Start and Cloudflare Workers, D1, and R2. Includes auth, multi-gateway billing, i18n, a bilingual admin console, and a scoped Streamable HTTP admin MCP server.
+website: https://builder.a7s.ai
+source: https://github.com/A7s-AI/a7s-builder
+categories: [appDevelopment, codeGeneration, aiAgentsWorkflows]
+tags: [opensource, mcp]
