@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: aiFetchly
+description: Open-source, local-first desktop AI agent for business automation: research, documents, customer communication and scheduled workflows, with plugins/MCP and business knowledge. Freemium.
+website: https://www.aifetchly.com
+categories: [aiAgentsWorkflows, businessProductivity]
+tags: [opensource]
+source: https://github.com/robertzengcn/aiFetchly
