@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: BulkPublish
+description: Social media scheduling and publishing platform with a hosted MCP server for drafting, scheduling and analyzing posts across 15 platforms.
+website: https://www.bulkpublish.com
+categories: [businessProductivity, contentGeneration, aiAgentsWorkflows]
+tags: [proprietary, mcp]
