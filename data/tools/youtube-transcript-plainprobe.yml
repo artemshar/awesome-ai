@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: YouTube Transcript (Plainprobe)
+description: Returns the transcripts of YouTube videos, playlists and channels as text, timestamped segments or chunks with links to the exact second. Paid per transcript on Apify, also usable as an MCP tool.
+website: https://apify.com/plainprobe/youtube-transcript-ai
+categories: [researchEducation, aiAgentsWorkflows]
+tags: [proprietary, mcp]
