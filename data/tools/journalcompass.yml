@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: JournalCompass
+description: Free bilingual journal search and AI matching tool covering 43,499 SCI/SSCI journals, with CAS quartile, impact factor, review time and APC/OA filters for researchers choosing where to submit.
+website: https://journalcompass.com/
+categories: [researchEducation]
+tags: [proprietary]
