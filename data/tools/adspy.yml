@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Adspy
+description: Remote MCP server that lets Claude, ChatGPT, Claude Code and Codex research a brand's public Meta and Google ads and its organic TikTok, YouTube and Instagram posts
+website: https://www.adspy.sh
+categories: [businessProductivity, pluginsIntegrations]
+tags: [proprietary, mcp]
