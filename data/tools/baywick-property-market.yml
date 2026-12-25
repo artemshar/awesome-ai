@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Baywick Property Market
+description: Free, read-only MCP server for recorded house sales in England and Wales. Assistants can compare postcode districts, check a budget and read the evidence behind a home estimate.
+website: https://www.baywick.co.uk/developers/mcp/
+categories: [pluginsIntegrations, researchEducation]
+tags: [proprietary, mcp]
