@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: MentionsAPI
+description: API and hosted MCP server that check whether AI answers from ChatGPT, Gemini, Perplexity, Google AI Overviews and others mention a brand, where it ranks and which sources they cite
+website: https://mentionsapi.com
+categories: [businessProductivity, pluginsIntegrations]
+tags: [proprietary, mcp]
