@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Apidly Cloud
+description: Managed GPU servers for AI, billed by the second, with an API, CLI and MCP server
+website: https://apidly.com
+categories: [infrastructureOperations]
+tags: [proprietary, mcp]
