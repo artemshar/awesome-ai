@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: ZeroLog Public Records Observatory
+description: Hosted read-only MCP server (12 tools, no auth) for searching official Swiss and EU procurement (SIMAP, EU TED), legislation (Fedlex, EUR-Lex), parliamentary items, and Swiss commercial gazette (SHAB) plus cantonal gazettes (Dec 2026+)
+website: https://records.zerolog.ch
+categories: [researchEducation, pluginsIntegrations]
+tags: [proprietary, mcp]
