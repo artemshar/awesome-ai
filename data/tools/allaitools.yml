@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: AITools (AllAITools)
+description: Bilingual English and Chinese directory indexing 107 editorially reviewed AI tools and foundation models across 18 categories with verified pricing tiers and side-by-side comparisons.
+website: https://allaitools.app/
+categories: [businessProductivity, researchEducation]
+tags: [proprietary]
