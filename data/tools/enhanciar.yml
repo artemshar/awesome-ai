@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Enhanciar
+description: Answers questions from a team's Slack, Gmail, Drive, Notion, Jira, Linear and GitHub with a link to every source, then drafts the reply or ticket for a person to approve.
+website: https://enhanciar.in
+categories: [businessProductivity, aiAgentsWorkflows, versionControl]
+tags: [proprietary, mcp]
