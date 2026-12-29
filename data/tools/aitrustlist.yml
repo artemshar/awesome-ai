@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: AITrustList
+description: Directory of AI software ranked by estimated monthly traffic and growth, with named-editor reviews, pros and cons, and a last-verified date on every listing.
+website: https://aitrustlist.com/
+categories: [businessProductivity]
+tags: [proprietary]
