@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: TranscriptFetch
+description: Transcript API and MCP server for YouTube, TikTok and Instagram. Give it a video, channel or profile link and it returns plain text or timestamped JSON, using speech recognition when a video has no captions. Paid, with 50 free credits at sign-up.
+website: https://transcriptfetch.com
+categories: [pluginsIntegrations, contentGeneration, aiAgentsWorkflows]
+tags: [proprietary, mcp]
