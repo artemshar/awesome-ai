@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: YouTube Transcript Scraper (Apify)
+description: Returns timestamped transcripts of YouTube videos, Shorts and channels as JSON, through an API or as a hosted MCP tool for AI agents.
+website: https://apify.com/johnvc/youtubetranscripts
+categories: [researchEducation]
+tags: [proprietary, mcp]
