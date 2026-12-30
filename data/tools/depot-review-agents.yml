@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Depot Review Agents
+description: AI code reviewers that follow your own instructions. Each one runs in a cloud sandbox, can build and test the change, and reports findings as GitHub checks.
+website: https://depot.dev/docs/review-agents/overview
+categories: [versionControl, developmentEnvironment]
+tags: [proprietary]
