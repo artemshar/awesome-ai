@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Altworthy MCP
+description: Find alternatives to Big Tech apps and compare up to four products. Check who owns each service and follow dated sources for pricing and licensing.
+website: https://altworthy.com/agents
+categories: [researchEducation, pluginsIntegrations]
+tags: [proprietary, mcp]
