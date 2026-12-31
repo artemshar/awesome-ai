@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Improvado MCP
+description: Hosted MCP server for comparing campaign spend and results across advertising, web analytics and CRM data connected to an Improvado workspace. Sign in with an Improvado account via OAuth.
+website: https://improvado.io/docs-section-topic/improvado-mcp
+categories: [businessProductivity, pluginsIntegrations]
+tags: [proprietary, mcp]
