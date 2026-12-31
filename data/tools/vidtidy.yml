@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: VidTidy
+description: AI video toolkit with 14 tools including hard-subtitle and watermark cleanup for your own media, HD restoration, transcript extraction, and a remote MCP server. Freemium with 50 signup credits.
+website: https://vidtidy.cn/tools/subtitle-remover
+categories: [mediaGeneration, contentGeneration]
+tags: [proprietary, mcp]
