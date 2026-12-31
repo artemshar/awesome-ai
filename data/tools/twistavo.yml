@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Twistavo
+description: AI video studio that replaces 1 to 4 people in a filmed clip and keeps the original sound; paid, one free image
+website: https://twistavo.com
+categories: [mediaGeneration]
+tags: [proprietary, mcp]
