@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Eventtia MCP
+description: Manage events, attendees, registrations, agendas, check-ins and payments on Eventtia from any AI assistant. Hosted remote MCP server with 51 tools; requires an Eventtia account and OAuth 2.1 sign-in.
+website: https://www.eventtia.com/mcp-server/
+categories: [businessProductivity, pluginsIntegrations]
+tags: [proprietary, mcp]
