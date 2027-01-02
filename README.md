@@ -4,16 +4,16 @@
 
 > A curated list of AI tools, platforms, and resources for developers, creators, and businesses.
 
-**227 tools** in **12 categories**. Search and filter them on the **[website](https://artemshar.github.io/awesome-ai/)**.
+**230 tools** in **12 categories**. Search and filter them on the **[website](https://artemshar.github.io/awesome-ai/)**.
 
 [![Add your tool](https://img.shields.io/badge/%2B_Add_your_tool-2ea44f?style=for-the-badge)](https://github.com/artemshar/awesome-ai/new/main/data/tools?filename=your-tool-name.yml&value=%23%20yaml-language-server%3A%20%24schema%3D..%2Ftool.schema.json%0A%23%201.%20Rename%20the%20file%20above%20to%20%3Cyour-tool-name%3E.yml%3A%20lowercase%20letters%2C%20digits%20and%20dashes%0A%23%202.%20Fill%20in%20the%20fields%2C%20then%20press%20%22Commit%20changes...%22%20and%20%22Propose%20changes%22%0A%23%20Guide%3A%20https%3A%2F%2Fgithub.com%2Fartemshar%2Fawesome-ai%2Fblob%2Fmain%2FCONTRIBUTING.md%0Atitle%3A%20Your%20Tool%0Adescription%3A%20One%20or%20two%20plain%20sentences%20about%20what%20the%20tool%20does%0Awebsite%3A%20https%3A%2F%2Fexample.com%0A%23%20source%3A%20https%3A%2F%2Fgithub.com%2Fyou%2Fyour-tool%20%20%23%20uncomment%20if%20the%20code%20is%20public%0Acategories%3A%20%5BdevelopmentEnvironment%5D%20%20%23%201-3%20categories%2C%20the%20first%20one%20is%20the%20main%0Atags%3A%20%5Bproprietary%5D%20%20%23%20opensource%20or%20proprietary%2C%20plus%20mcp%20if%20it%20ships%20an%20MCP%20server%0A)
 [![Browse the website](https://img.shields.io/badge/Browse_the_website-1f6feb?style=for-the-badge)](https://artemshar.github.io/awesome-ai/)
 
 ## Contents
 
-- [🌱 New this month](#-new-this-month) (24)
+- [🌱 New this month](#-new-this-month) (27)
 - [Foundation Models](#foundation-models) (14)
-- [Development Environment](#development-environment) (50)
+- [Development Environment](#development-environment) (52)
 - [Application Development](#application-development) (27)
 - [Media Generation](#media-generation) (47)
 - [Business & Productivity](#business--productivity) (17)
@@ -23,7 +23,7 @@
 - [Code Generation](#code-generation) (10)
 - [Plugins & Integrations](#plugins--integrations) (17)
 - [Content Generation](#content-generation) (1)
-- [AI Agents & Workflows](#ai-agents--workflows) (7)
+- [AI Agents & Workflows](#ai-agents--workflows) (8)
 - [Tags](#tags)
 - [Contributing](#contributing)
 
@@ -32,6 +32,9 @@
 ## 🌱 New this month
 
 - [ai-panel](https://ai.dtok.io) - MIT-licensed, self-hosted AI API gateway and token relay with OpenAI and Anthropic compatibility, upstream key-pool failover, rate limits, and prepaid usage billing. · *Infrastructure & Operations* [![GitHub](https://img.shields.io/github/stars/ai-dashboad/ai-panel?style=flat&logo=github&label=)](https://github.com/ai-dashboad/ai-panel)
+- [Byheart](https://byheart.pzza.works) - Tells code a coding agent looked up from code it wrote from memory, and checks the remembered imports against the installed packages. · *Development Environment* [![GitHub](https://img.shields.io/github/stars/pzzaworks/byheart?style=flat&logo=github&label=)](https://github.com/pzzaworks/byheart)
+- [Hermes Agent](https://hermesagent.com) - Open-source AI agent from Nous Research that keeps persistent memory, builds reusable skills, and runs from the CLI, desktop, mobile, or chat apps · *AI Agents & Workflows* [![GitHub](https://img.shields.io/github/stars/NousResearch/hermes-agent?style=flat&logo=github&label=)](https://github.com/NousResearch/hermes-agent)
+- [Trodden](https://trodden.pzza.works) - Reads coding agent session logs, finds the files agents looked for and never found, and writes signs to the real ones for the next session. · *Development Environment* [![GitHub](https://img.shields.io/github/stars/pzzaworks/trodden?style=flat&logo=github&label=)](https://github.com/pzzaworks/trodden)
 - [Veselo AI](https://veselo.ai) - Unified multimodal AI platform offering an OpenAI and Anthropic-compatible API across 205 models, an OAuth 2.1 remote MCP server (https://veselo.ai/mcp), official SDKs (npm, JSR, Go, PHP, Rust), and 83 free online tools. · *Infrastructure & Operations*
 - [A7s Builder](https://builder.a7s.ai) - MIT-licensed, agent-native full-stack AI product starter for TanStack Start and Cloudflare Workers, D1, and R2. Includes auth, multi-gateway billing, i18n, a bilingual admin console, and a scoped Streamable HTTP admin MCP server. · *Application Development* [![GitHub](https://img.shields.io/github/stars/A7s-AI/a7s-builder?style=flat&logo=github&label=)](https://github.com/A7s-AI/a7s-builder)
 - [Adun](https://adun.dev) - AI tutor that builds a learning plan around your goal and level, checks your reasoning, then gives you a new problem to solve without hints. Runs on your own AI model or account · *Research & Education*
@@ -83,7 +86,7 @@
 ## Development Environment
 
 <details open>
-<summary>Integrated Development Environments, code assistants, testing, and documentation tools · <b>50 tools</b> · <a href="https://artemshar.github.io/awesome-ai/?categories=developmentEnvironment">filter on the website</a></summary>
+<summary>Integrated Development Environments, code assistants, testing, and documentation tools · <b>52 tools</b> · <a href="https://artemshar.github.io/awesome-ai/?categories=developmentEnvironment">filter on the website</a></summary>
 
 - [Agent QA](https://github.com/vostride/agent-qa) - Self-improving QA agent for natural-language web and mobile tests with persistent test memory and UI-change adaptation [![GitHub](https://img.shields.io/github/stars/vostride/agent-qa?style=flat&logo=github&label=)](https://github.com/vostride/agent-qa)
 - [aiXcoder](https://www.aixcoder.com/en/) - Multi-IDE assistant
@@ -92,6 +95,7 @@
 - [AskCodi](https://www.askcodi.com/) - Multi-editor coding assistant
 - [Better Agents](https://github.com/langwatch/better-agents) 🆕 - CLI tool and a set of standards for agent building [![GitHub](https://img.shields.io/github/stars/langwatch/better-agents?style=flat&logo=github&label=)](https://github.com/langwatch/better-agents)
 - [Blackbox AI](https://www.useblackbox.io/) - VS Code extension with references
+- [Byheart](https://byheart.pzza.works) 🆕 - Tells code a coding agent looked up from code it wrote from memory, and checks the remembered imports against the installed packages. [![GitHub](https://img.shields.io/github/stars/pzzaworks/byheart?style=flat&logo=github&label=)](https://github.com/pzzaworks/byheart)
 - [Carbonate](https://carbonate.dev/) - Natural language end-to-end testing
 - [Cline](https://marketplace.visualstudio.com/items?itemName=saoudrizwan.claude-dev) - Autonomous VS Code agent
 - [Codeium](https://codeium.com/) - AI assistant with autocomplete and chat
@@ -132,6 +136,7 @@
 - [Theia IDE](https://theia-ide.org/) - Extensible open-source IDE with AI features
 - [trae](https://www.trae.ai/) - Adaptive AI IDE for enhanced productivity
 - [Trelent](https://trelent.net/) - AI-powered docstring generation
+- [Trodden](https://trodden.pzza.works) 🆕 - Reads coding agent session logs, finds the files agents looked for and never found, and writes signs to the real ones for the next session. [![GitHub](https://img.shields.io/github/stars/pzzaworks/trodden?style=flat&logo=github&label=)](https://github.com/pzzaworks/trodden)
 - [UI Pilot](https://ui-pilot.com/) - AI code editor for Material UI forms
 - [Windsurf](https://codeium.com/windsurf) - AI-powered IDE with advanced features
 - [YYLO](https://github.com/yylo-dev/yylo) - Open source npm CLI that orchestrates coding agents across git worktrees with Kanban task management, typed merge flows, and agent skill packs [![GitHub](https://img.shields.io/github/stars/yylo-dev/yylo?style=flat&logo=github&label=)](https://github.com/yylo-dev/yylo)
@@ -389,10 +394,11 @@
 ## AI Agents & Workflows
 
 <details open>
-<summary>Tools for building AI agents and workflows · <b>7 tools</b> · <a href="https://artemshar.github.io/awesome-ai/?categories=aiAgentsWorkflows">filter on the website</a></summary>
+<summary>Tools for building AI agents and workflows · <b>8 tools</b> · <a href="https://artemshar.github.io/awesome-ai/?categories=aiAgentsWorkflows">filter on the website</a></summary>
 
 - [Agent Barn](https://agentbarn.dev) 🆕 - Self-hosted control plane for AI agents on Kubernetes. Teams talk to agents in Slack, Teams, Telegram, or email, agents work across Jira, GitHub, and Confluence, and every tool call and cost is recorded [![GitHub](https://img.shields.io/github/stars/aai-labs/agent-barn?style=flat&logo=github&label=)](https://github.com/aai-labs/agent-barn)
 - [Aident Loadout](https://aident.ai) - Hosted MCP server and CLI that gives coding agents app connections and skills, with credentials kept in a vault and actions written to an audit log
+- [Hermes Agent](https://hermesagent.com) 🆕 - Open-source AI agent from Nous Research that keeps persistent memory, builds reusable skills, and runs from the CLI, desktop, mobile, or chat apps [![GitHub](https://img.shields.io/github/stars/NousResearch/hermes-agent?style=flat&logo=github&label=)](https://github.com/NousResearch/hermes-agent)
 - [Langflow](https://www.langflow.org/desktop/) - Open-source visual builder for designing and running AI agents and workflows, including a desktop app [![GitHub](https://img.shields.io/github/stars/langflow-ai/langflow?style=flat&logo=github&label=)](https://github.com/langflow-ai/langflow)
 - [n8n](https://n8n.io/) - AI workflow automation to implement multi-step AI agents and integrate apps [![GitHub](https://img.shields.io/github/stars/n8n-io/n8n?style=flat&logo=github&label=)](https://github.com/n8n-io/n8n)
 - [Orbi](https://orbi.build/?ref=dir-artemshar) 🆕 - Open-source (AGPL-3.0) coding agent for GitHub: label an Issue and it implements the change in an isolated worktree, runs tests, opens a PR, and merges after a separate AI review [![GitHub](https://img.shields.io/github/stars/orbi-build/orbi?style=flat&logo=github&label=)](https://github.com/orbi-build/orbi)
@@ -408,9 +414,9 @@
 Tags cut across categories. Open them on the website to combine with categories and search.
 
 - [Our Favorite](https://artemshar.github.io/awesome-ai/?tags=favorite) (5) - Our favorite AI tools that you must absolutely check out! (maintainers only)
-- [Open Source](https://artemshar.github.io/awesome-ai/?tags=opensource) (68) - Source code is publicly available (partially or completely)
+- [Open Source](https://artemshar.github.io/awesome-ai/?tags=opensource) (71) - Source code is publicly available (partially or completely)
 - [Proprietary](https://artemshar.github.io/awesome-ai/?tags=proprietary) (159) - Owned by a specific entity, source code is not publicly available
-- [MCP](https://artemshar.github.io/awesome-ai/?tags=mcp) (16) - Ships a Model Context Protocol (MCP) server, so AI agents can use it directly
+- [MCP](https://artemshar.github.io/awesome-ai/?tags=mcp) (17) - Ships a Model Context Protocol (MCP) server, so AI agents can use it directly
 
 ## Contributing
 
