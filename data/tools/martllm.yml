@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: MartLLM
+description: MCP server that reads a product page into structured JSON, then makes product shots and short ad video across 340+ models. Each call is priced first and a cost ceiling refuses anything above it.
+website: https://martllm.com/docs/mcp
+source: https://github.com/AL-Global-Org/martllm-claude-plugin
+categories: [mediaGeneration, aiAgentsWorkflows]
+tags: [proprietary, mcp]
