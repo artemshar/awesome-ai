@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: GenPlenty
+description: Generate a starting image or upload a still, then describe the camera or subject motion to create a video. The editor shows a credit estimate before rendering.
+website: https://genplenty.com/
+categories: [mediaGeneration]
+tags: [proprietary, mcp]
