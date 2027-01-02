@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Veselo AI
+description: Unified multimodal AI platform offering an OpenAI and Anthropic-compatible API across 205 models, an OAuth 2.1 remote MCP server (https://veselo.ai/mcp), official SDKs (npm, JSR, Go, PHP, Rust), and 83 free online tools.
+website: https://veselo.ai
+categories: [infrastructureOperations, mediaGeneration, pluginsIntegrations]
+tags: [proprietary, mcp]
