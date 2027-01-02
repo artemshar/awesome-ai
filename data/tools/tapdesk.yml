@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: TapDesk
+description: Native Android, iOS, Apple Watch, and macOS cockpit for monitoring and approving remote Claude Code and Codex CLI sessions with zero-knowledge remote control over LAN, Tailscale, or MIT self-hosted relay.
+website: https://wangyanshang.github.io/tapdesk/
+categories: [developmentEnvironment, infrastructureOperations]
+tags: [proprietary]
