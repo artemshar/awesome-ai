@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Zipline
+description: Runs GitHub Actions jobs on hosted Linux runners. Coding agents can use its remote MCP server to read job logs, rerun jobs or cancel runs and see what each run cost.
+website: https://zipline.fast
+categories: [infrastructureOperations, developmentEnvironment]
+tags: [proprietary, mcp]
