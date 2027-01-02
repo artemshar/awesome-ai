@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: CorpusIQ
+description: Hosted MCP server that connects 40+ business platforms through one OAuth flow, giving AI assistants 121 tools to query CRM, analytics, ads, email and finance data with cited sources.
+website: https://corpusiq.io
+categories: [businessProductivity, aiAgentsWorkflows]
+tags: [proprietary, mcp]
