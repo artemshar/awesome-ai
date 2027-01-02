@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Hermes Agent
+description: Open-source AI agent from Nous Research that keeps persistent memory, builds reusable skills, and runs from the CLI, desktop, mobile, or chat apps
+website: https://hermesagent.com
+source: https://github.com/NousResearch/hermes-agent
+categories: [aiAgentsWorkflows, developmentEnvironment, businessProductivity]
+tags: [opensource, mcp]
