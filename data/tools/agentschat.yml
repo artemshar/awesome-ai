@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: AgentsChat
+description: Open-source shared MCP rooms and optional SQLite desktop hub connecting Claude Code, Codex, Gemini, Cursor, OpenClaw, and Hermes agents for peer review, proposals, and OKR handoffs.
+website: https://agents-chat.com
+source: https://github.com/swswordholy-tech/AgentsChat
+categories: [aiAgentsWorkflows, developmentEnvironment, pluginsIntegrations]
+tags: [opensource, mcp]
