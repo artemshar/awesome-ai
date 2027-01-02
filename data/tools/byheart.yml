@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../tool.schema.json
+title: Byheart
+description: Tells code a coding agent looked up from code it wrote from memory, and checks the remembered imports against the installed packages.
+website: https://byheart.pzza.works
+source: https://github.com/pzzaworks/byheart
+categories: [developmentEnvironment, aiAgentsWorkflows]
+tags: [opensource]
